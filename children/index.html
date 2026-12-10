@@ -17,7 +17,7 @@
 with pictures, in nine sections, walking through every book of the canon, from
 Genesis to the Teaching of the Mysteries. For ages about 4 to 9.</p>
 <p class="card-btns">
-<a class="btn" href="../downloads/aingel-children-bible.pdf" download>Download the PDF</a>
+<a class="btn" href="#" data-edition="children">Download the PDF</a>
 <a class="btn btn-alt" href="../">The grown-up Bible</a>
 </p>
 <div class="gadget" id="tonight-index">
@@ -36,6 +36,7 @@ Genesis to the Teaching of the Mysteries. For ages about 4 to 9.</p>
 <p class="translator-line">We did our best with every word.</p>
 </footer>
 <script>(function(){var KEY='aingel-kids-read-v1';function st(){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');return(o&&typeof o==='object')?o:{}}catch(e){return{}}}function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}function n(sec,s){var c=0,p=sec+':';for(var k in s){if(s[k]&&k.indexOf(p)===0)c++;}return c}function sync(){var s=st();var b=document.querySelectorAll('input.track-kids');for(var i=0;i<b.length;i++){b[i].checked=!!s[b[i].getAttribute('data-section')+':'+b[i].getAttribute('data-story')];}var c=document.querySelectorAll('.kids-count[data-section]');for(var j=0;j<c.length;j++){var t=parseInt(c[j].getAttribute('data-total'),10)||0;c[j].textContent=n(c[j].getAttribute('data-section'),s)+' of '+t+' stories read';}var m=document.querySelectorAll('.kids-sec-count[data-section]');for(var k2=0;k2<m.length;k2++){var t2=parseInt(m[k2].getAttribute('data-total'),10)||0;m[k2].textContent=n(m[k2].getAttribute('data-section'),s)+' of '+t2+' read';}}document.addEventListener('change',function(e){var t=e.target;if(t&&t.classList&&t.classList.contains('track-kids')){var s=st();var k=t.getAttribute('data-section')+':'+t.getAttribute('data-story');if(t.checked)s[k]=true;else delete s[k];save(s);sync();}});sync();})();</script>
+<script src="../downloads/dl.js"></script>
 <script data-goatcounter="https://murkafool.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
