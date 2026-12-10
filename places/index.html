@@ -6,14 +6,6 @@
 <title>Places of the Book — Aingel Chronicles: The Complete 81-Book Ethiopian Canon in English</title>
 <meta name="description" content="Aingel Chronicles: The Complete 81-Book Ethiopian Canon in English — free to read and download. By Cory Brent.">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<style>
-#places-map { height: 480px; width: 100%; border: 1px solid #4a3512; background: #241a0c; z-index: 0; }
-#places-map img { max-width: none; }
-#places-map .map-fallback { padding: 1em; color: #b99a55; }
-@media (max-width: 600px) { #places-map { height: 360px; } }
-</style>
-
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 </head>
 <body class="paper">
@@ -30,189 +22,184 @@ photograph stands with its photographer and its license.</p>
 say so: at Axum the camera stands inside the new church of the same
 compound, and at Dura-Europos the place itself survives only in its
 painting.</p>
-<!-- THE MAP: HOW TO ADD A PLACE (nothing else to touch)
-     1. Copy any art-card block below and give it a new id.
-     2. On that section tag, set data-lat=".." data-lon=".." data-map="Place, Country".
-     3. Done. The script at the foot of this page reads every card's
-        data attributes and draws the pin itself. Cards sharing one
-        site share the SAME lat/lon and data-map, and share one pin
-        that lists all their cards. -->
-<nav class="catalog" aria-label="Places contents">
-    <h2>Contents</h2>
-    <ul>
-      <li><a href="#places-map">The Map</a></li>
-      <li><a href="#lalibela-bete-giyorgis">Wall One — Ethiopia, the Canon&rsquo;s Homeland (11 cards)</a></li>
-      <li><a href="#sinai-st-catherines-monastery">Wall Two — The Ground of Scripture (11 cards)</a></li>
-      <li><a href="#ephesus-library-of-celsus">Wall Three — The Apostolic Churches (6 cards)</a></li>
-      <li><a href="#hagia-sophia-istanbul">Wall Four — The Imperial Churches (3 cards)</a></li>
-      <li><a href="#etchmiadzin-cathedral">Wall Five — The First Christian Nations (3 cards)</a></li>
-      <li><a href="#caesarea-maritima-aqueduct">Wall Six — The Holy Land (5 cards)</a></li>
-      <li><a href="#st-anthonys-monastery">Wall Seven — Egypt and Sinai (5 cards)</a></li>
-      <li><a href="#acrocorinth-corinth">Wall Eight — Greece and the Aegean (5 cards)</a></li>
-      <li><a href="#pergamum-acropolis-theatre">Wall Nine — Asia Minor (6 cards)</a></li>
-      <li><a href="#babylon-southern-palace">Wall Ten — Mesopotamia and Persia (6 cards)</a></li>
-      <li><a href="#carthage">Wall Eleven — The West (6 cards)</a></li>
-    </ul>
-  </nav>
-
-<section class="map-block">
-<h2>The Map</h2>
-<p>Every pin stands on a place that still stands. Click or tap a pin to jump to its photograph.</p>
-<div id="places-map"><p class="map-fallback">The map needs a connection to load its tiles. The photographs below stand on their own.</p></div>
-</section>
-
+<p>Wall One — Ethiopia, the Canon&rsquo;s Homeland: <a href="#lalibela-bete-giyorgis">Bete Giyorgis — Lalibela</a> &middot; <a href="#axum-st-mary-of-zion">St. Mary of Zion — Axum</a> &middot; <a href="#debre-damo-monastery">Debre Damo Monastery</a> &middot; <a href="#lake-tana-ura-kidane-mehret">Ura Kidane Mehret — Lake Tana</a> &middot; <a href="#axum-rome-stele">The Rome Stele — Axum</a> &middot; <a href="#lalibela-medhane-alem">Bete Medhane Alem — Lalibela</a> &middot; <a href="#lalibela-medhane-alem-shrine">Shrine inside Bete Medhane Alem</a> &middot; <a href="#abreha-atsbeha-adam-eve">Adam and Eve — Abreha and Atsbeha</a> &middot; <a href="#wukro-chirkos">Wukro Chirkos — Wukro, Tigray</a> &middot; <a href="#debre-berhan-selassie-wall">Debre Berhan Selassie — Wall and Tower</a> &middot; <a href="#narga-selassie-horsemen">Horsemen Mural — Narga Selassie, Lake Tana</a> &middot; <a href="#timkat-fasilides-bath">Timkat at the Bath of Fasilides — Gondar</a> &middot; <a href="#timkat-tabot-procession">The Tabot in Procession — Timkat</a> &middot; <a href="#axum-chapel-of-the-tablet">The Chapel of the Tablet — Axum</a></p>
+<p>Wall Two — The Ground of Scripture: <a href="#sinai-st-catherines-monastery">St. Catherine&rsquo;s Monastery — Sinai</a> &middot; <a href="#bethlehem-church-of-the-nativity">Church of the Nativity — Bethlehem</a> &middot; <a href="#jerusalem-holy-sepulchre-entrance">Church of the Holy Sepulchre — Jerusalem</a> &middot; <a href="#qumran-cave">The Scroll Cave — Qumran</a> &middot; <a href="#capernaum-synagogue">The Synagogue at Capernaum</a> &middot; <a href="#madaba-jerusalem-panel">The Madaba Map — Jerusalem Panel</a> &middot; <a href="#nazareth-annunciation">The Basilica of the Annunciation — Nazareth</a> &middot; <a href="#mount-nebo-mosaics">The Memorial Church of Moses — Mount Nebo</a> &middot; <a href="#gethsemane-olive-trees">The Garden of Gethsemane — Ancient Olive Trees</a> &middot; <a href="#dominus-flevit">Dominus Flevit — The Lord Wept</a> &middot; <a href="#hebron-machpelah">The Cave of the Patriarchs — Machpelah, from the South</a></p>
+<p>Wall Three — The Apostolic Churches: <a href="#ephesus-library-of-celsus">The Library of Celsus — Ephesus</a> &middot; <a href="#patmos-cave-of-the-apocalypse">Cave of the Apocalypse — Patmos</a> &middot; <a href="#dura-europos-good-shepherd">The Good Shepherd — Dura-Europos</a> &middot; <a href="#antioch-st-peter">The Church of St. Peter — Antioch</a> &middot; <a href="#philippi-mosaic">Philippi — Floor Mosaic Naming Paul</a> &middot; <a href="#malta-catacombs">St. Paul's Catacombs — Rabat, Malta</a></p>
+<p>Wall Four — The Imperial Churches: <a href="#hagia-sophia-istanbul">Hagia Sophia — Istanbul</a> &middot; <a href="#ravenna-san-vitale-apse-mosaic">The Apse Mosaic — San Vitale, Ravenna</a> &middot; <a href="#rome-san-clemente-apse">The Apse Mosaic — San Clemente, Rome</a></p>
+<p>Wall Five — The First Christian Nations: <a href="#etchmiadzin-cathedral">Etchmiadzin Cathedral</a> &middot; <a href="#svetitskhoveli-from-jvari">Svetitskhoveli Cathedral from Jvari</a> &middot; <a href="#hanging-church">The Hanging Church — Old Cairo</a></p>
 <h2>Wall One — Ethiopia, the Canon&rsquo;s Homeland</h2>
 <p>The churches of the church that kept all eighty-one books — carved down into living rock, set on a rope-cliff, gathered around a great lake.</p>
-<section class="art-card" id="lalibela-bete-giyorgis" data-lat="12.0317" data-lon="39.0411" data-map="Lalibela, Ethiopia">
+<section class="art-card" id="lalibela-bete-giyorgis">
 <h3 class="music-title">Bete Giyorgis — Lalibela</h3>
 <p class="art-date">12th–13th century &middot; Lalibela, Ethiopia</p>
 <img class="art-photo" data-place="lalibela-bete-giyorgis" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The cross-shaped rock-hewn church of Bete Giyorgis, seen from above in its excavated pit">
 <p class="music-story">Lalibela holds eleven monolithic rock-hewn churches, carved in the 12th–13th centuries under King Gebre Mesqel Lalibela of the Zagwe dynasty, who is said to have built the town as a &ldquo;New Jerusalem.&rdquo; Bete Giyorgis, dedicated to St. George, patron saint of Ethiopia, is the most finely built and best preserved of them — a church in the form of a cross, cut down into a single block of living rock. The site has been a UNESCO World Heritage Site since 1978 and remains in daily Ethiopian Orthodox worship: these churches still serve the church that kept the full 81-book canon, the Psalms and Gospels sung in Ge&rsquo;ez on ground Lalibela shaped after Jerusalem itself.</p>
 <p class="music-credit">Photograph by Bernard Gagnon &middot; <a href="https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_03.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="axum-st-mary-of-zion" data-lat="14.1317" data-lon="38.7197" data-map="Axum, Ethiopia">
+<section class="art-card" id="axum-st-mary-of-zion">
 <h3 class="music-title">St. Mary of Zion — Axum</h3>
 <p class="art-date">The new church, 1950s &middot; Axum, Ethiopia</p>
 <img class="art-photo" data-place="axum-st-mary-of-zion" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Interior of the New Church of St. Mary of Zion, looking toward the curtained sanctuary">
 <p class="music-story">Axum was the capital of the Aksumite kingdom. King Ezana&rsquo;s conversion in the 4th century made it one of the first Christian kingdoms on earth; a church of St. Mary of Zion was built under Ezana, destroyed in the 1500s, and rebuilt. Ethiopian tradition holds that the Ark of the Covenant rests in the Chapel of the Tablet beside the old church, guarded by a single monk for life. The new church in this photograph — its interior, looking toward the curtained sanctuary — was built under Emperor Haile Selassie in the 1950s, within the same compound. The <em>Kebra Nagast</em>, one of the 81 books, tells how Menelik I, son of Solomon and the Queen of Sheba (1 Kings 10), brought the Ark to Axum; the Ark texts themselves are Exodus 25 and 37.</p>
 <p class="music-credit">Photograph by A. Davey &middot; <a href="https://commons.wikimedia.org/wiki/File:New_Church_of_St._Mary_of_Zion,_Axum,_Ethiopia_(2846160704).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
 </section>
-<section class="art-card" id="debre-damo-monastery" data-lat="14.382" data-lon="39.29" data-map="Debre Damo, Ethiopia">
+<section class="art-card" id="debre-damo-monastery">
 <h3 class="music-title">Debre Damo Monastery</h3>
 <p class="art-date">Founded 6th century &middot; Tigray, Ethiopia</p>
 <img class="art-photo" data-place="debre-damo-monastery" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="A painted monastery church on the edge of the Debre Damo plateau, the Tigray lowlands falling away behind">
 <p class="music-story">Debre Damo is a flat-topped mountain in Tigray — about a thousand metres by four hundred, at 2,216 metres up — hosting a monastery tradition claims was founded in the 6th century by Abuna Aregawi, one of the Nine Saints. It is reached only by a rope up a sheer cliff some fifteen metres high, admits men only, and keeps both a famed collection of manuscripts and the earliest existing church building in Ethiopia still in its original Aksumite style. Its monks guarded Ge&rsquo;ez manuscripts of the broad Ethiopian canon through the medieval centuries, and its founder belongs to the Nine Saints tradition that stands behind the Ge&rsquo;ez Bible itself. The photograph shows a monastery church on the plateau&rsquo;s edge.</p>
 <p class="music-credit">Photograph by Rod Waddington &middot; <a href="https://commons.wikimedia.org/wiki/File:Debre_Damo_monastery_(2017).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="lake-tana-ura-kidane-mehret" data-lat="11.665" data-lon="37.333" data-map="Lake Tana - Zege Peninsula, Ethiopia">
+<section class="art-card" id="lake-tana-ura-kidane-mehret">
 <h3 class="music-title">Ura Kidane Mehret — Lake Tana</h3>
 <p class="art-date">14th century &middot; Zege Peninsula, Lake Tana, Ethiopia</p>
 <img class="art-photo" data-place="lake-tana-ura-kidane-mehret" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The round church of Ura Kidane Mehret under its conical thatched roof, among the trees">
 <p class="music-story">The convent of Ura Kidane Mehret was founded in the 14th century by the saint Betre Mariyam — &ldquo;Rod of Mary&rdquo; — and the present circular church dates from the 16th century. Its interior is covered with murals painted between roughly one hundred and two hundred and fifty years ago, the most significant by Alaqa Engida in the reign of Menelik II, and its treasury holds embroidered robes and the crowns of emperors Yohannes IV, Tewodros II and Tekle Giyorgis. Lake Tana&rsquo;s island and peninsula monasteries have kept church treasures and manuscripts in isolation for centuries — part of the monastic world through which books like Enoch and Jubilees, lost elsewhere, survived complete inside the 81-book canon.</p>
 <p class="music-credit">Photograph by Bernard Gagnon &middot; <a href="https://commons.wikimedia.org/wiki/File:Ura_Kidane_Mehret_Church_01.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="axum-rome-stele" data-lat="14.1317" data-lon="38.7197" data-map="Axum, Ethiopia">
+<section class="art-card" id="axum-rome-stele">
 <h3 class="music-title">The Rome Stele — Axum</h3>
 <p class="art-date">4th century &middot; Axum, Ethiopia</p>
 <img class="art-photo" data-place="axum-rome-stele" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The re-erected Aksumite stele at Axum, its carved false doors and window-tracery running up the shaft">
 <p class="music-story">The 24-metre re-erected Aksumite stele in the stele field at Axum, its carved false doors and window-tracery running up the shaft. Carved and erected in the fourth century by the Kingdom of Aksum, looted to Rome in 1937, and returned and re-erected at Axum in 2008. Captioned honestly: the stelae themselves are pre-Christian royal tombs, and this hangs here NOT as a Christian object but as the monument of the kingdom at its conversion under King Ezana (r. ca. 320s–360s) — the soil the <em>Kebra Nagast</em>, one of the 81 books, grows in: Menelik I, son of Solomon and the Queen of Sheba (1 Kings 10), bringing the Ark to Axum (Exodus 25, 37). Lalibela&rsquo;s churches deliberately echo these stelae&rsquo;s carved architecture.</p>
 <p class="music-credit">Photograph by Ondřej Žváček &middot; <a href="https://en.m.wikivoyage.org/wiki/File:Rome_Stele.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="lalibela-medhane-alem" data-lat="12.0317" data-lon="39.0411" data-map="Lalibela, Ethiopia">
+<section class="art-card" id="lalibela-medhane-alem">
 <h3 class="music-title">Bete Medhane Alem — Lalibela</h3>
 <p class="art-date">Rock-hewn &middot; Lalibela, Ethiopia</p>
 <img class="art-photo" data-place="lalibela-medhane-alem" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The largest monolithic rock-hewn church in the world, its colonnade in its excavated pit">
 <p class="music-story">The largest monolithic rock-hewn church in the world (33.5 × 23.5 m, over 11.5 m high), its temple-like colonnade of 34 exterior pillars, in its excavated pit. Northern group, Lalibela; thought by some to copy the original St. Mary of Zion at Axum; home of the Lalibela Cross (stolen 1997, recovered and returned 2001). Three symbolic empty graves inside are said to be prepared for Abraham, Isaac and Jacob. The Saviour of the World, in the New Jerusalem Lalibela built after Jerusalem — Genesis patriarchs honoured inside, Gospels sung in Ge'ez outside.</p>
 <p class="music-credit">Photograph by Giustino &middot; <a href="https://commons.wikimedia.org/wiki/File:Bet_Medhane_Alem_church_Lalibela.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
 </section>
-<section class="art-card" id="lalibela-medhane-alem-shrine" data-lat="12.0317" data-lon="39.0411" data-map="Lalibela, Ethiopia">
+<section class="art-card" id="lalibela-medhane-alem-shrine">
 <h3 class="music-title">Shrine inside Bete Medhane Alem</h3>
 <p class="art-date">Lalibela, Ethiopia</p>
 <img class="art-photo" data-place="lalibela-medhane-alem-shrine" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The shrine inside Bete Medhane Alem: the Virgin and Child stand under a knitted orange mantle">
 <p class="music-story">A living shrine, not a ruin: the stand holding an image of the Virgin Mary with the infant Jesus under a knitted orange mantle, tin birds circling above painted metal cones, Ethiopian yellow-green-red everywhere. This is how the church is dressed for worship now, in the colours of Ethiopian Orthodox devotion. Mary and the infant Jesus (Luke 2; Matthew 2) — the devotional heart of the Ethiopian church, where Mary is venerated above all saints.</p>
 <p class="music-credit">Photograph by A. Davey &middot; <a href="https://commons.wikimedia.org/wiki/File:Detail,_Shrine_in_the_Church_of_Bet_Medhane_Alem,_Lalibela,_Ethiopia_(Best_Viewed_%22Large%22_or_%22Original%22)_(3199777380).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
 </section>
-<section class="art-card" id="abreha-atsbeha-adam-eve" data-lat="14.09293" data-lon="39.56546" data-map="Abreha Atsbeha, Ethiopia">
+<section class="art-card" id="abreha-atsbeha-adam-eve">
 <h3 class="music-title">Adam and Eve — Abreha and Atsbeha</h3>
 <p class="art-date">Tigray, Ethiopia</p>
 <img class="art-photo" data-place="abreha-atsbeha-adam-eve" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Wall painting of Adam and Eve inside Abreha and Atsbeha Church">
 <p class="music-story">Abreha and Atsbeha, ~15 km from Wukro, is among Tigray's earliest churches — tradition dates it to the 4th-century twin kings Abreha and Atsbeha (identified with Ezana and Sayzana), whose bodies are claimed to be entombed there; its murals, in Ge'ez-labelled programmes of saints' lives and biblical scenes, are among the finest in Tigray. Genesis 2–3, the Fall itself, painted where the congregation stands. Pairs with the Dura-Europos Adam-and-Eve fresco already on the museum's wall — the same scene, an Ethiopian millennium later.</p>
 <p class="music-credit">Photograph by Bernard Gagnon &middot; <a href="https://commons.wikimedia.org/wiki/File:Abreha_and_Atsbeha_Church_-_Adam_and_Eve_02.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, 2.5, 2.0, 1.0 (GFDL 1.2 also offered) — shared here under the same license.</p>
 </section>
-<section class="art-card" id="wukro-chirkos" data-lat="13.78611" data-lon="39.60222" data-map="Wukro, Ethiopia">
+<section class="art-card" id="wukro-chirkos">
 <h3 class="music-title">Wukro Chirkos — Wukro, Tigray</h3>
 <p class="art-date">4th century &middot; Wukro, Tigray</p>
 <img class="art-photo" data-place="wukro-chirkos" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The semi-monolithic church of Wukro Chirkos at the edge of Wukro town">
 <p class="music-story">The semi-monolithic church at the edge of Wukro town — side walls, front wall and roof fully freed from the rock, attached only at floor and back wall. Believed carved in the 4th century; rectangular carved columns of quartz-rich sandstone, arches, curved ceilings with carved decoration; an Aksumite-type inscribed sandstone slab found nearby supports the early date. The most accessible of all Tigray rock churches — 500 m from the main road. A 4th-century church of the Ezana generation — the conversion era made stone.</p>
 <p class="music-credit">Photograph by Bernard Gagnon &middot; <a href="https://commons.wikimedia.org/wiki/File:Wukro_Chirkos_02.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, 2.5, 2.0, 1.0 (GFDL 1.2 also offered) — shared here under the same license.</p>
 </section>
-<section class="art-card" id="debre-berhan-selassie-wall" data-lat="12.61248" data-lon="37.47999" data-map="Gondar, Ethiopia">
+<section class="art-card" id="debre-berhan-selassie-wall">
 <h3 class="music-title">Debre Berhan Selassie — Wall and Tower</h3>
 <p class="art-date">Late 17th century &middot; Gondar, Ethiopia</p>
 <img class="art-photo" data-place="debre-berhan-selassie-wall" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The stone wall and rounded tower of the Debre Berhan Selassie compound">
 <p class="music-story">Debre Berhan Selassie ("Trinity and Mountain of Light"), built in the late 17th century, is the church that survived Gondar's 1888 sacking — tradition says a swarm of bees, aided by the Archangel Michael with a flaming sword, turned the Dervishes from its doors. Inside, every wall and the ceiling are painted: the life of Christ, the Passion, and the famous ceiling of winged cherub faces. The Trinity (Matthew 28:19) and the angelic host (Revelation 4–5; Psalm 91:11) — the church whose ceiling is the choir of heaven. Honest scope note: this keeper is the exterior; the famous angel ceiling itself is not in this haul.</p>
 <p class="music-credit">Photograph by Bernard Gagnon &middot; <a href="https://commons.wikimedia.org/wiki/File:Church_of_Debra_Berhan_Selassie_-_Wall.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, 2.5, 2.0, 1.0 (GFDL 1.2 also offered) — shared here under the same license.</p>
 </section>
-<section class="art-card" id="narga-selassie-horsemen" data-lat="11.62" data-lon="37.41" data-map="Lake Tana - Dek Island, Ethiopia">
+<section class="art-card" id="narga-selassie-horsemen">
 <h3 class="music-title">Horsemen Mural — Narga Selassie, Lake Tana</h3>
 <p class="art-date">Late 18th century &middot; Dek Island, Lake Tana</p>
 <img class="art-photo" data-place="narga-selassie-horsemen" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Mural painting of horsemen, equestrian saints in the Gondarine manner, inside Narga Selassie">
 <p class="music-story">Narga Selassie ("Trinity of the Rest") on Dek Island, Lake Tana, was built by Empress Mentewab in the late 18th century, reputedly using a gigantic sycamore fig for doors and roof; its maqdas paintings completely cover the walls, including the foundress prostrated at the feet of Mary and Jesus. A new Lake Tana face to set beside the held Ura Kidane Mehret exterior — this one is the painting inside. The equestrian saints (George above all) who ride through Ethiopian church painting — the saints' lives as the congregation's picture-Bible, in the monastery tradition that preserved the Ge'ez canon.</p>
 <p class="music-credit">Photograph by A. Davey &middot; <a href="https://commons.wikimedia.org/wiki/File:Horsemen_(2380850347).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
 </section>
+<section class="art-card" id="timkat-fasilides-bath">
+<h3 class="music-title">Timkat at the Bath of Fasilides — Gondar</h3>
+<p class="art-date">Timkat, Epiphany (January 19) &middot; Gondar, Ethiopia</p>
+<img class="art-photo" data-place="timkat-fasilides-bath" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Bath of Fasilides at Gondar during Timkat, the stone pavilion standing in the blessed water">
+<p class="music-story">Timkat, the Epiphany of the Lord: the feast the Ethiopian church keeps on January 19, when the tabot — the replica of the Ark of the Covenant, the throne of the church — is carried out of every church in procession, and the waters are blessed in memory of Christ&rsquo;s baptism in the Jordan. At Gondar the blessing is given at the Bath of Fasilides, the 17th-century royal pool, and the crowd plunges into the blessed water. Matthew 3:13–17 — the baptism itself, the heavens opened, the Spirit descending. The tabot procession is the Ark story of this site&rsquo;s own books, walked through the streets once a year.</p>
+<p class="music-credit">Photograph by Brian Dell &middot; <a href="https://commons.wikimedia.org/wiki/File:Fasilides_Bath_Timkat.JPG">Wikimedia Commons</a> &middot; CC0 — given to the public domain</p>
+</section>
+<section class="art-card" id="timkat-tabot-procession">
+<h3 class="music-title">The Tabot in Procession — Timkat</h3>
+<p class="art-date">Timkat, Epiphany (January 19) &middot; Ethiopia</p>
+<img class="art-photo" data-place="timkat-tabot-procession" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Priests carrying the tabot under ceremonial umbrellas in the Timkat procession">
+<p class="music-story">Priests carry the tabot through the streets of the Timkat procession, shaded by ceremonial umbrellas, the crowd singing behind them. The tabot — a wooden tablet inscribed with the name of the church&rsquo;s patron, kept on the altar and never seen unveiled — stands for the Ark of the Covenant itself, and its procession is the centre of the Ethiopian Epiphany: the Ark goes out among the people, as the Ark went out before Israel. 2 Samuel 6 — David bringing the Ark up to Jerusalem with shouting and with the sound of the trumpet; 1 Kings 8 — the Ark set in the Holy of Holies. The same Ark the Kebra Nagast says was carried to Axum.</p>
+<p class="music-credit">Photograph by Khajitdadddy &middot; <a href="https://commons.wikimedia.org/wiki/File:Priests_carrying_Tabot_during_Timket.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
+</section>
+<section class="art-card" id="axum-chapel-of-the-tablet">
+<h3 class="music-title">The Chapel of the Tablet — Axum</h3>
+<p class="art-date">Axum, Ethiopia</p>
+<img class="art-photo" data-place="axum-chapel-of-the-tablet" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Chapel of the Tablet at Axum, the small domed chapel beside St. Mary of Zion">
+<p class="music-story">The Chapel of the Tablet, the small domed chapel in the compound of St. Mary of Zion at Axum, where — by the tradition the Ethiopian Orthodox Church has kept for centuries — the Ark of the Covenant itself rests, guarded by a single monk who never leaves the compound. The chapel stands beside the old and the new churches of St. Mary of Zion, in the city of the Aksumite kings, where the Kebra Nagast says Menelik I brought the Ark from Jerusalem. The claim is the church&rsquo;s own tradition, told here as tradition: no visitor enters, no photograph is taken inside, and the guardian&rsquo;s word is the only witness. Exodus 25 — the Ark made to the pattern shown on the mountain; 1 Kings 8 — the glory filling the house.</p>
+<p class="music-credit">Photograph by A. Davey &middot; <a href="https://commons.wikimedia.org/wiki/File:The_Chapel_Of_The_Tablet,_Axum,_Ethiopia_(2842610803).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
+</section>
 <h2>Wall Two — The Ground of Scripture</h2>
 <p>The ground the Scriptures themselves walk: the mountain of the Law, the town of the birth, the city of the empty tomb, and the cave that kept the scrolls — and the Galilee Jesus walked, the mountain Moses viewed from, and the map the whole canon walks on.</p>
-<section class="art-card" id="sinai-st-catherines-monastery" data-lat="28.5558" data-lon="33.9756" data-map="Saint Catherine's, Sinai, Egypt">
+<section class="art-card" id="sinai-st-catherines-monastery">
 <h3 class="music-title">St. Catherine&rsquo;s Monastery — Sinai</h3>
 <p class="art-date">Established AD 565 &middot; Sinai, Egypt</p>
 <img class="art-photo" data-place="sinai-st-catherines-monastery" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The fortified monastery of St. Catherine beneath the granite slopes of Mount Sinai">
 <p class="music-story">Founded under the Emperor Justinian I and established in AD 565 at the foot of Mount Sinai, on the ground tradition identifies with the Burning Bush, St. Catherine&rsquo;s is among the oldest continuously functioning Christian monasteries in the world, and its walled compound guards one of the great manuscript libraries of the ancient church. Exodus walks this ground: the Burning Bush (Exodus 3) and the Giving of the Law on the mountain above (Exodus 19–20).</p>
 <p class="music-credit">Photograph by Berthold Werner &middot; <a href="https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="bethlehem-church-of-the-nativity" data-lat="31.70424" data-lon="35.20631" data-map="Bethlehem">
+<section class="art-card" id="bethlehem-church-of-the-nativity">
 <h3 class="music-title">Church of the Nativity — Bethlehem</h3>
 <p class="art-date">Dedicated 339, rebuilt under Justinian &middot; Bethlehem</p>
 <img class="art-photo" data-place="bethlehem-church-of-the-nativity" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Manger Square in front of the Church of the Nativity, Bethlehem">
 <p class="music-story">The basilica over the Grotto of the Nativity was commissioned by Constantine the Great after his mother Helena&rsquo;s visit of 325–326, likely built 330–333 and dedicated on 31 May 339. Destroyed by fire during the Samaritan revolts of the 6th century, it was rebuilt by the Emperor Justinian and stands basically unchanged since — the oldest major church in the Holy Land, and the grotto the oldest site continuously used for Christian worship. Here, in David&rsquo;s Bethlehem, the town Micah named (Micah 5:2), the Gospels place the birth of Jesus (Matthew 2; Luke 2).</p>
 <p class="music-credit">Photograph by Berthold Werner &middot; <a href="https://commons.wikimedia.org/wiki/File:Bethlehem_BW_2010-09-21_12-34-02.JPG">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="jerusalem-holy-sepulchre-entrance" data-lat="31.7784" data-lon="35.2296" data-map="Jerusalem - Holy Sepulchre">
+<section class="art-card" id="jerusalem-holy-sepulchre-entrance">
 <h3 class="music-title">Church of the Holy Sepulchre — Jerusalem</h3>
 <p class="art-date">Crusader church, rebuilt 1810 &middot; Jerusalem</p>
 <img class="art-photo" data-place="jerusalem-holy-sepulchre-entrance" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The entrance of the Church of the Holy Sepulchre, Jerusalem">
 <p class="music-story">This church stands on the site Christian tradition regards as the place of Jesus&rsquo; crucifixion, burial and resurrection, and is named for his empty tomb. Crusader rebuilding in the 12th century gave much of the church its Romanesque character, gathering Golgotha and the tomb under one roof; the present fabric dates largely from the rebuilding after the fire of 1808, completed 1810. Its chapels are shared under the long-standing Status Quo arrangement among the Greek Orthodox, Armenian and Roman Catholic churches — with Ethiopian Orthodox worship on its roof at Deir es-Sultan. Its chapters are the Passion and Resurrection chapters of all four Gospels: Matthew 27–28, Mark 15–16, Luke 23–24, John 19–20.</p>
 <p class="music-credit">Photograph by Berthold Werner &middot; <a href="https://commons.wikimedia.org/wiki/File:Jerusalem_Holy_Sepulchre_BW_19.JPG">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="qumran-cave" data-lat="31.7419" data-lon="35.4578" data-map="Qumran">
+<section class="art-card" id="qumran-cave">
 <h3 class="music-title">The Scroll Cave — Qumran</h3>
 <p class="art-date">c. 150 BCE – 72/73 CE &middot; Judaean Desert</p>
 <img class="art-photo" data-place="qumran-cave" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Qumran cave in whose cliffs the Dead Sea Scrolls were found">
 <p class="music-story">The settlement at Qumran, in the Judaean Desert above the Dead Sea, is associated with a community — usually identified with the Essenes — who lived there from about 150 BCE until 72/73 CE. In 1947 Bedouin shepherds found the first scrolls in the cave in this photograph; eleven caves eventually yielded the Dead Sea Scrolls, the oldest known biblical manuscripts. The caves also preserved fragments of books the Ethiopian canon never lost — Enoch traditions, including the Book of Giants, and Jubilees material, alongside the Temple Scroll and the great Isaiah Scroll. Enoch and Jubilees stand complete only in the 81-book canon.</p>
 <p class="music-credit">Photograph by Effi Schweizer, released by the photographer into the public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Qumran.jpeg">Wikimedia Commons</a> &middot; Public domain</p>
 </section>
-<section class="art-card" id="capernaum-synagogue" data-lat="32.8806" data-lon="35.5736" data-map="Capernaum">
+<section class="art-card" id="capernaum-synagogue">
 <h3 class="music-title">The Synagogue at Capernaum</h3>
 <p class="art-date">4th-century synagogue over a 1st-century one &middot; Sea of Galilee</p>
 <img class="art-photo" data-place="capernaum-synagogue" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ruins of the white limestone synagogue at Capernaum">
 <p class="music-story">Capernaum was Jesus&rsquo; base in Galilee. The standing white limestone synagogue is fourth-century, built over the black-basalt synagogue of Jesus&rsquo; own day; the town&rsquo;s houses, the octagonal church over Peter&rsquo;s house, and the synagogue were excavated from the nineteenth century on. Matthew 4:12–13 (Jesus &ldquo;dwelt in Capernaum&rdquo;), Mark 1:21 (teaching in the synagogue on the Sabbath), Luke 7:2–5 (the centurion who &ldquo;built us a synagogue&rdquo;). An honest note stands on this card: the camera stands on a later building over the original site — the fourth-century synagogue over the first-century one, not Jesus&rsquo; own walls.</p>
 <p class="music-credit">Photograph by David Shankbone &middot; <a href="https://en.wikivoyage.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="madaba-jerusalem-panel" data-lat="31.71769" data-lon="35.79412" data-map="Madaba, Jordan">
+<section class="art-card" id="madaba-jerusalem-panel">
 <h3 class="music-title">The Madaba Map — Jerusalem Panel</h3>
 <p class="art-date">6th-century mosaic &middot; Church of St. George, Madaba, Jordan</p>
 <img class="art-photo" data-place="madaba-jerusalem-panel" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Detail of the Madaba Map mosaic: 6th-century Jerusalem">
 <p class="music-story">The oldest surviving cartographic depiction of the Holy Land, a sixth-century floor mosaic in the Byzantine church of St. George at Madaba; about a quarter of the original survives, naming some 150 towns. This panel shows Jerusalem — Damascus Gate, St. Stephen&rsquo;s Gate, Golden Gate, Tower of David, Church of the Holy Sepulchre, Cardo Maximus. The map IS the geography of the canon in stone: Jerusalem, Bethlehem, Jericho, and the Jordan, drawn by Christians who still walked those roads, picturing the world of Joshua through the Gospels. An honest note: a detail panel of the map, not the whole fifteen-metre floor, and the church above it is modern, the mosaic Byzantine.</p>
 <p class="music-credit">Photograph by David Bjorgen &middot; <a href="https://en.wikivoyage.org/wiki/File:Madaba_Jerusalem_Mosaic.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="nazareth-annunciation" data-lat="32.70218" data-lon="35.29756" data-map="Nazareth">
+<section class="art-card" id="nazareth-annunciation">
 <h3 class="music-title">The Basilica of the Annunciation — Nazareth</h3>
 <p class="art-date">Consecrated 1969 &middot; Nazareth</p>
 <img class="art-photo" data-place="nazareth-annunciation" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Basilica of the Annunciation, Nazareth">
 <p class="music-story">The present basilica (consecrated 1969, architect Giovanni Muzio) stands over the Grotto of the Annunciation, on the site of three earlier churches — Byzantine, Crusader, and later — at the south of the ancient Nazareth village, where excavations also found houses, wells, and granaries of the old village. Luke 1:26–38, the Annunciation to Mary in Nazareth; Matthew 2:23 and Luke 2:39–52, Jesus&rsquo; upbringing in Nazareth. An honest note: a modern basilica on an ancient holy site, not an ancient building itself.</p>
 <p class="music-credit">Photograph by David Shankbone &middot; <a href="https://en.wikivoyage.org/wiki/File:Church_of_the_Annunciation_2_by_David_Shankbone.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="mount-nebo-mosaics" data-lat="31.7679" data-lon="35.7256" data-map="Mount Nebo, Jordan">
+<section class="art-card" id="mount-nebo-mosaics">
 <h3 class="music-title">The Memorial Church of Moses — Mount Nebo</h3>
 <p class="art-date">Byzantine basilica under a modern memorial church &middot; Jordan</p>
 <img class="art-photo" data-place="mount-nebo-mosaics" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Floor mosaics of the Memorial Church of Moses on Mount Nebo">
 <p class="music-story">On the summit where Moses viewed the Promised Land, a small church visited by the pilgrim Egeria in the fourth century was rebuilt and enlarged in the fifth–sixth centuries with side chapels, baptistery, and rich mosaics; the modern Memorial Church of Moses (restored 2013) protects the Byzantine basilica. Deuteronomy 34:1–4 — Moses on Nebo viewing the land he would not enter — and Numbers 27, the succession to Joshua on the same ground. An honest note: a modern protective church over a Byzantine basilica over a traditional site, and Moses&rsquo; burial place itself is unknown (Deuteronomy 34:6) — the photo shows the memorial, not a grave.</p>
 <p class="music-credit">Photograph by David Bjorgen &middot; <a href="https://en.wikipedia.org/wiki/File:Mt_Nebo_Mosaic.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="gethsemane-olive-trees" data-lat="31.7794" data-lon="35.2394" data-map="Jerusalem - Gethsemane">
+<section class="art-card" id="gethsemane-olive-trees">
 <h3 class="music-title">The Garden of Gethsemane — Ancient Olive Trees</h3>
 <p class="art-date">Jerusalem &middot; Mount of Olives</p>
 <img class="art-photo" data-place="gethsemane-olive-trees" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ancient gnarled olive trees in the Garden of Gethsemane">
 <p class="music-story">"Gethsemane" means oil press. The garden at the foot of the Mount of Olives holds eight ancient olives, scientifically dated to around 900 years old but with rootstock possibly far older; a 1,500-year-old Byzantine church and a Second Temple mikveh were found at the site in 2020. The present Church of All Nations (1924) stands over a Byzantine church and a Crusader church, enshrining the Rock of Agony. Matthew 26:36–46; Mark 14:32–42; Luke 22:39–46 — Jesus' agony and arrest, the night before the Crucifixion. Honest note: the trees are ancient but are not proven to be the very trees of that night; the garden, not a building, is the keeper here.</p>
 <p class="music-credit">Photograph by Ian Scott &middot; <a href="https://commons.wikimedia.org/wiki/File:Olives_in_Gethsemane-4_(3856635164).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="dominus-flevit" data-lat="31.7789" data-lon="35.2447" data-map="Jerusalem - Dominus Flevit">
+<section class="art-card" id="dominus-flevit">
 <h3 class="music-title">Dominus Flevit — The Lord Wept</h3>
 <p class="art-date">1953–55 &middot; Mount of Olives, Jerusalem</p>
 <img class="art-photo" data-place="dominus-flevit" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Exterior of the teardrop-shaped Dominus Flevit Church">
 <p class="music-story">Teardrop-shaped church (1953–55, Antonio Barluzzi) on a 5th-century Byzantine church site, over tombs back to c. 1600 BC; its west window frames Jerusalem, with the altar cross aligned on the Holy Sepulchre. Luke 19:41–44 — Jesus weeping over Jerusalem on the approach from the Mount of Olives; the prophecy of the city's fall, fulfilled AD 70. Honest note: a 1950s church on a Byzantine site marking a Crusader-or-later tradition; the weeping spot is traditional, not excavated fact.</p>
 <p class="music-credit">Photograph by Alon Alush &middot; <a href="https://commons.wikimedia.org/wiki/File:Dominus_Flevit_Church_-_exterior_view.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="hebron-machpelah" data-lat="31.52371" data-lon="35.11057" data-map="Hebron">
+<section class="art-card" id="hebron-machpelah">
 <h3 class="music-title">The Cave of the Patriarchs — Machpelah, from the South</h3>
 <p class="art-date">Herodian enclosure &middot; Hebron</p>
 <img class="art-photo" data-place="hebron-machpelah" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Cave of the Patriarchs enclosure at Hebron, seen from the south">
@@ -221,42 +208,42 @@ painting.</p>
 </section>
 <h2>Wall Three — The Apostolic Churches</h2>
 <p>The churches of the apostolic age: a library in Paul&rsquo;s Ephesus, the cave of John&rsquo;s Revelation, the first house church ever found — and the cave church where disciples were first called Christians.</p>
-<section class="art-card" id="ephesus-library-of-celsus" data-lat="37.9397" data-lon="27.3414" data-map="Ephesus, Turkey">
+<section class="art-card" id="ephesus-library-of-celsus">
 <h3 class="music-title">The Library of Celsus — Ephesus</h3>
 <p class="art-date">c. 110–117 AD &middot; Ephesus, Türkiye</p>
 <img class="art-photo" data-place="ephesus-library-of-celsus" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The restored two-storey façade of the Library of Celsus, Ephesus">
 <p class="music-story">The Library of Celsus was built about 110–117 AD by the consul Tiberius Julius Aquila Polemaeanus as a memorial to his father, the former consul Tiberius Julius Celsus Polemaeanus; it held some 12,000 scrolls and was the third-largest library of the Roman Empire, after Alexandria and Pergamum. Its interior burned in 262 AD; the façade fell in an earthquake around 1000 AD and stood as rubble until German archaeologists completed its reconstruction in 1978. Paul lived and taught in this city (Acts 19), the Letter to the Ephesians bears its name, and Ephesus is the first of the seven churches addressed in Revelation (2:1–7).</p>
 <p class="music-credit">Photograph by Warren LeMay &middot; <a href="https://commons.wikimedia.org/wiki/File:Library_of_Celsus,_Ephesus_Archaeological_Site,_Selcuk,_Turkiye_(53527965893).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="patmos-cave-of-the-apocalypse" data-lat="37.31433" data-lon="26.54458" data-map="Patmos, Greece">
+<section class="art-card" id="patmos-cave-of-the-apocalypse">
 <h3 class="music-title">Cave of the Apocalypse — Patmos</h3>
 <p class="art-date">Patmos, Greece &middot; the cave of Revelation 1:9</p>
 <img class="art-photo" data-place="patmos-cave-of-the-apocalypse" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The whitewashed entrance of the Cave of the Apocalypse, its mosaic of John dictating over the door">
 <p class="music-story">The cave on the road between Chora and Skala is reputed to be where John received and dictated the Book of Revelation; the mosaic over its door shows him dictating to his scribe Prochoros. Above it on the hill stands the Monastery of Saint John the Theologian, founded in 1088, around which the town of Chora grew; cave, monastery and town together were inscribed as a UNESCO World Heritage Site in 1999. Its chapter is Revelation&rsquo;s first: &ldquo;I John&hellip; was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ&rdquo; (Revelation 1:9).</p>
 <p class="music-credit">Photograph by Vladimir Boskovic &middot; <a href="https://commons.wikimedia.org/wiki/File:Cave_of_the_Apocalypse.jpg">Wikimedia Commons</a> &middot; Public domain</p>
 </section>
-<section class="art-card" id="dura-europos-good-shepherd" data-lat="34.7486" data-lon="40.7286" data-map="Dura-Europos, Syria">
+<section class="art-card" id="dura-europos-good-shepherd">
 <h3 class="music-title">The Good Shepherd — Dura-Europos</h3>
 <p class="art-date">c. 233–235 AD &middot; baptistry fresco, now at Yale</p>
 <img class="art-photo" data-place="dura-europos-good-shepherd" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The baptistry wall painting of the Good Shepherd, with Adam and Eve below">
 <p class="music-story">The Dura-Europos church is the earliest identified Christian house church: an ordinary house converted for worship about 233–235 AD, with one room made into a baptistry. When the city was besieged in 256 AD, defenders filled the buildings along the western wall with earth — a rampart that buried and preserved both this church and the neighbouring synagogue for some 1,700 years. The house does not stand to be visited; what survives is its baptistry&rsquo;s painting, removed after excavation and now kept at the Yale University Art Gallery — the Good Shepherd, with Adam and Eve below, among the earliest depictions of Jesus ever found. The fresco preaches the canon in paint: Genesis 3 below the Shepherd, Psalm 23 and John 10 in the Shepherd himself, over the very font where new believers were baptised.</p>
 <p class="music-credit">The ancient painter is unknown; photograph by Marsyas &middot; <a href="https://commons.wikimedia.org/wiki/File:Dura_Europos_Baptistry_Good_Shepherd.jpg">Wikimedia Commons</a> &middot; Public domain</p>
 </section>
-<section class="art-card" id="antioch-st-peter" data-lat="36.2083" data-lon="36.1786" data-map="Antioch, Turkey">
+<section class="art-card" id="antioch-st-peter">
 <h3 class="music-title">The Church of St. Peter — Antioch</h3>
 <p class="art-date">Cave church, Crusader façade, 1863 restoration &middot; Antakya, Türkiye</p>
 <img class="art-photo" data-place="antioch-st-peter" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Façade of the cave church of St. Peter in Antioch">
 <p class="music-story">A cave carved into Mount Starius (13 by 9.5 by 7 metres), where tradition says Peter preached and founded the Antioch church. The oldest surviving parts are fourth–fifth century (mosaic floor, fresco traces); Crusaders lengthened it and built the façade, and Capuchins restored it in 1863. Now a museum; worship by permit. Acts 11:26 — &ldquo;the disciples were called Christians first in Antioch&rdquo; — Acts 13:1–3, the Antioch church sending out Paul and Barnabas, and Galatians 2:11, Peter at Antioch. An honest note: cave plus Crusader façade plus nineteenth-century restoration — the &ldquo;oldest church&rdquo; claim is tradition, and the visible front is not first-century.</p>
 <p class="music-credit">Photograph by Volkan Hatem &middot; <a href="https://en.wikivoyage.org/wiki/File:Antioch_Saint_Pierre_Church_Front.JPG">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="philippi-mosaic" data-lat="41.0108" data-lon="24.29273" data-map="Philippi, Greece">
+<section class="art-card" id="philippi-mosaic">
 <h3 class="music-title">Philippi — Floor Mosaic Naming Paul</h3>
 <p class="art-date">Octagonal Basilica &middot; Philippi, Greece</p>
 <img class="art-photo" data-place="philippi-mosaic" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Floor mosaic of Philippi's Octagonal Church with the name of Paul in the third line">
 <p class="music-story">Philippi, Roman colony on the Via Egnatia, UNESCO 2016: forum, theatre, Basilicas A and B (c. 550), and the Octagonal Church built over the "Paul" basilica. The so-called Prison of Paul is a Roman cistern later turned into a shrine — tradition, not proven prison. Acts 16 — Lydia's baptism (the first in Europe), Paul and Silas imprisoned and freed, the Philippian jailer's conversion; the Letter to the Philippians. Honest note: the mosaic names Paul but is centuries later than Paul; the photo is a detail, not the whole basilica.</p>
 <p class="music-credit">Photograph by Berthold Werner &middot; <a href="https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Philippi_BW_2017-10-05_12-54-40.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="malta-catacombs" data-lat="35.88043" data-lon="14.39757" data-map="Rabat, Malta">
+<section class="art-card" id="malta-catacombs">
 <h3 class="music-title">St. Paul's Catacombs — Rabat, Malta</h3>
 <p class="art-date">4th–8th centuries &middot; Rabat, Malta</p>
 <img class="art-photo" data-place="malta-catacombs" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Panorama of St. Paul's Catacombs at Rabat, Malta">
@@ -265,21 +252,21 @@ painting.</p>
 </section>
 <h2>Wall Four — The Imperial Churches</h2>
 <p>The great churches of the Christian empire: Justinian&rsquo;s Holy Wisdom, Ravenna&rsquo;s sanctuary of gold — and Rome&rsquo;s layered basilica, where the Cross grows as a tree.</p>
-<section class="art-card" id="hagia-sophia-istanbul" data-lat="41.00803" data-lon="28.97834" data-map="Istanbul, Turkey">
+<section class="art-card" id="hagia-sophia-istanbul">
 <h3 class="music-title">Hagia Sophia — Istanbul</h3>
 <p class="art-date">Built 532–537 &middot; Istanbul, Türkiye</p>
 <img class="art-photo" data-place="hagia-sophia-istanbul" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Hagia Sophia — dome, half-domes and minarets — seen from Sultanahmet Square">
 <p class="music-story">The present Hagia Sophia was built 532–537 on the orders of the Emperor Justinian I, designed by the Greek scientists Isidore of Miletus and Anthemius of Tralles — the third Church of the Holy Wisdom on the site. It was dedicated to the Logos, the Holy Wisdom of God, and its massive dome made it the world&rsquo;s largest cathedral for nearly a thousand years; it is considered the epitome of Byzantine architecture. It is named for <em>Sophia</em> — Holy Wisdom, the Wisdom of Proverbs 8 and of the Wisdom of Solomon, a book the Ethiopian canon keeps — and for a thousand years it was the great church of the Greek-reading Bible world.</p>
 <p class="music-credit">Photograph by Rraj89 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hagia_Sofya,_Istanbul.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="ravenna-san-vitale-apse-mosaic" data-lat="44.42003" data-lon="12.19477" data-map="Ravenna, Italy">
+<section class="art-card" id="ravenna-san-vitale-apse-mosaic">
 <h3 class="music-title">The Apse Mosaic — San Vitale, Ravenna</h3>
 <p class="art-date">Consecrated 547 &middot; Ravenna, Italy</p>
 <img class="art-photo" data-place="ravenna-san-vitale-apse-mosaic" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The apse mosaic of San Vitale: Christ enthroned between archangels, with St. Vitalis and Bishop Ecclesius">
 <p class="music-story">San Vitale was consecrated in 547 AD, and its sanctuary mosaics are among the supreme survivals of Byzantine art. In the apse, Christ sits enthroned between two archangels, with St. Vitalis and Bishop Ecclesius, who offers a model of the church; around the sanctuary stand the offering scenes of Abraham entertaining the angels and the Sacrifice of Isaac, the sacrifices of Abel and Melchizedek, and the famous court panels of the Emperor Justinian and the Empress Theodora. The walls read Genesis in gold: Abraham and Isaac (Genesis 18 and 22), Abel and Melchizedek (Genesis 4 and 14), framing the altar — the old sacrifices gathered around the Lamb.</p>
 <p class="music-credit">Photograph by Petar Milo&scaron;evi&cacute; &middot; <a href="https://commons.wikimedia.org/wiki/File:Apse_mosaic_-_Basilica_of_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
 </section>
-<section class="art-card" id="rome-san-clemente-apse" data-lat="41.8894" data-lon="12.4975" data-map="Rome, Italy">
+<section class="art-card" id="rome-san-clemente-apse">
 <h3 class="music-title">The Apse Mosaic — San Clemente, Rome</h3>
 <p class="art-date">12th-century mosaic &middot; Rome</p>
 <img class="art-photo" data-place="rome-san-clemente-apse" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Apse mosaic of San Clemente, Rome: the Cross as the Tree of Life">
@@ -288,279 +275,26 @@ painting.</p>
 </section>
 <h2>Wall Five — The First Christian Nations</h2>
 <p>The nations that took the Gospel first and kept it: Armenia, the first state to adopt Christianity, and Georgia, converted in the fourth century — their great cathedrals, still standing.</p>
-<section class="art-card" id="etchmiadzin-cathedral" data-lat="40.1575" data-lon="44.2939" data-map="Etchmiadzin, Armenia">
+<section class="art-card" id="etchmiadzin-cathedral">
 <h3 class="music-title">Etchmiadzin Cathedral</h3>
 <p class="art-date">Core 483/4, dome and belfries 17th century &middot; Vagharshapat, Armenia</p>
 <img class="art-photo" data-place="etchmiadzin-cathedral" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Etchmiadzin Cathedral, mother church of the Armenian Apostolic Church">
 <p class="music-story">Mother church of the Armenian Apostolic Church. Tradition dates the original to 301–303 under Gregory the Illuminator after King Tiridates III adopted Christianity — Armenia the first state to do so. The core of the present building is 483/4, with a seventeenth-century dome and belfries and an 1868 sacristy; a UNESCO World Heritage Site since 2000. Its canon tie is the first Christian nation itself, built on the apostolic preaching tradition (Thaddeus and Bartholomew in Armenia), and Gregory&rsquo;s vision of the Only-Begotten descending — the Incarnation of John 1 — striking the ground with a golden hammer to mark the site. An honest note: a small file (800 by 600), usable as it stands.</p>
 <p class="music-credit">Photograph by Heretiq &middot; <a href="https://en.wikivoyage.org/wiki/File:Echmiadzin-cathedral.jpg">Wikimedia Commons</a> &middot; Public domain</p>
 </section>
-<section class="art-card" id="svetitskhoveli-from-jvari" data-lat="41.84177" data-lon="44.72104" data-map="Mtskheta, Georgia">
+<section class="art-card" id="svetitskhoveli-from-jvari">
 <h3 class="music-title">Svetitskhoveli Cathedral from Jvari</h3>
 <p class="art-date">Present building 1010–1029 &middot; Mtskheta, Georgia</p>
 <img class="art-photo" data-place="svetitskhoveli-from-jvari" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Svetitskhoveli Cathedral and Mtskheta seen from the Jvari monastery">
 <p class="music-story">Svetitskhoveli (&ldquo;Life-Giving Pillar&rdquo;) is Georgia&rsquo;s great cathedral, on the site of a fourth-century church; the present building is eleventh century (1010–1029). Tradition says Christ&rsquo;s robe, brought by a Mtskheta Jew from Jerusalem, is buried beneath it, and a cedar pillar miraculously rose over the spot. Jvari monastery above it is sixth–seventh century. The robe of Christ (John 19:23–24, the seamless robe cast lots for at the Cross) is Georgia&rsquo;s founding relic, and the church that guards it stands for the conversion of Georgia under St. Nino in the fourth century. An honest note: a distant view of the cathedral in its town, not a close architectural frame.</p>
 <p class="music-credit">Photograph by Kober &middot; <a href="https://commons.wikimedia.org/wiki/File:View_of_Svetitskhoveli_from_Jvari.jpg">Wikimedia Commons</a> &middot; Public domain</p>
 </section>
-<section class="art-card" id="hanging-church" data-lat="30.00501" data-lon="31.22988" data-map="Old Cairo, Egypt">
+<section class="art-card" id="hanging-church">
 <h3 class="music-title">The Hanging Church — Old Cairo</h3>
 <p class="art-date">5th–7th century, restored 9th–10th &middot; Old Cairo, Egypt</p>
 <img class="art-photo" data-place="hanging-church" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Hanging Church in Old Cairo">
 <p class="music-story">The Church of St. Mary at Babylon, built over the gatehouse of the Roman fortress of Babylon; the nave suspended over a passage, hence "hanging"; principal church 5th–7th century, restored under Patriarchs Yusab I (830–849) and Abraham (975–978); seat of the Coptic Pope from 1047; 110 icons, ebony-and-ivory iconostasis. Matthew 2:13–15, the Holy Family's flight into Egypt (the neighbouring Abu Serga crypt is the traditional resting place on that flight); and the Coptic church that kept the Scriptures in Egypt while the Ethiopian church kept them in Africa — sister streams of the same ancient Bible. Honest note: the flight-into-Egypt resting place is tradition, and the Hanging Church itself is a Coptic shrine of Mary, not a Gospel event site; the tie is Egypt-and-exile, stated as such.</p>
 <p class="music-credit">Photograph by Blueshade &middot; <a href="https://commons.wikimedia.org/wiki/File:Cairo,_Old_Cairo,_Hanging_Church,_Egypt,_Oct_2004_edit.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a> — shared here under the same license.</p>
-</section>
-<h2>Wall Six — The Holy Land</h2>
-<p>The ground of the Gospels and the conquest — from the aqueduct at Caesarea to the tell of Jericho.</p>
-<section class="art-card" id="caesarea-maritima-aqueduct" data-lat="32.506568" data-lon="34.897378" data-map="Caesarea Maritima, Israel">
-<h3 class="music-title">The Aqueduct — Caesarea Maritima</h3>
-<p class="art-date">Herodian city, c. 22–10 BCE &middot; Mediterranean coast, Israel</p>
-<img class="art-photo" data-place="caesarea-maritima-aqueduct" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The standing arches of the Roman aqueduct at Caesarea Maritima, on the Mediterranean shore">
-
-<p class="music-story">Herod the Great built Caesarea Maritima on the site of Straton&rsquo;s Tower, naming it for Caesar Augustus, and gave it an artificial harbour, a theatre, a hippodrome and the aqueduct whose arches still stand on the beach north of the city. It became the Roman capital of Judaea, and the Acts of the Apostles keeps returning here: Philip the evangelist settled here (Acts 8:40; 21:8), Peter baptised the centurion Cornelius here (Acts 10), and Paul was held prisoner here for two years (Acts 24:27) before his voyage to Rome (Acts 27). An honest note: this photograph shows the aqueduct, not the harbour or theatre; a second, Hadrianic channel was later built beside Herod&rsquo;s, so the standing arches are a layered Roman water system, not a single Herodian build.</p>
-<p class="music-credit">Photograph by Berthold Werner, released by the photographer into the public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Caesarea_maritima_BW_3.JPG">Wikimedia Commons</a> &middot; Public domain</p>
-</section>
-<section class="art-card" id="tel-megiddo" data-lat="32.5833" data-lon="35.1833" data-map="Tel Megiddo, Israel">
-<h3 class="music-title">Tel Megiddo — Armageddon</h3>
-<p class="art-date">Ancient tell &middot; Jezreel Valley, Israel</p>
-<img class="art-photo" data-place="tel-megiddo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Aerial view of Tel Megiddo, the archaeological mound in the Jezreel Valley">
-
-<p class="music-story">Megiddo guarded the pass where the coastal road from Egypt met the road into the Jezreel Valley, and city after city was built on the same mound until the tell rose above the plain. Judges 5:19 sets the battle against Sisera &ldquo;at Taanach, by the waters of Megiddo&rdquo;; 2 Kings 23:29 records King Josiah&rsquo;s death at Megiddo at the hands of Pharaoh Necho; and Revelation 16:16 gathers the armies of the end times at Armageddon — Har Megiddo, the mount of Megiddo. The tell, with its Canaanite altar, water system and Iron Age remains, was inscribed as a UNESCO World Heritage Site in 2005 as one of the Biblical Tels. An honest note: the mound is the place, not a single battle&rsquo;s battlefield — many battles were fought in its valley across millennia.</p>
-<p class="music-credit">Photograph by Avram Graicer &middot; <a href="https://commons.wikimedia.org/w/index.php?curid=36308008">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="masada-aerial" data-lat="31.31556" data-lon="35.35389" data-map="Masada, Israel">
-<h3 class="music-title">Masada — The Desert Fortress</h3>
-<p class="art-date">Herodian fortress, 1st century BCE &middot; Judaean Desert, Israel</p>
-<img class="art-photo" data-place="masada-aerial" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Aerial photograph of Masada, the flat-topped fortress plateau in the Judaean Desert above the Dead Sea">
-<p class="music-story">Herod the Great fortified this isolated plateau above the Dead Sea between about 37 and 31 BCE, walling the summit and building storerooms, bathhouses and two palaces, including the Northern Palace on three terraces down the cliff. At the end of the First Jewish&ndash;Roman War, Roman troops besieged the fortress; Josephus recounts that the Sicarii defenders and their families died by their own hands rather than surrender, a story modern archaeology has questioned in its details even as the siege works — the camps and the great assault ramp — still ring the rock. Masada was inscribed as a UNESCO World Heritage Site in 2001. It is not a scene of the Gospels, but the ground of the war that destroyed the Temple within a generation of Jesus&rsquo; ministry (see Luke 21:20&ndash;24 for the Gospel&rsquo;s warning of Jerusalem&rsquo;s coming siege).</p>
-<p class="music-credit">Photograph by Andrew Shiva &middot; <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Masada_(Israel)_06.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="tabgha-multiplication" data-lat="32.8734" data-lon="35.5492" data-map="Tabgha, Israel">
-<h3 class="music-title">The Church of the Multiplication — Tabgha</h3>
-<p class="art-date">Modern church, 1982, over a 5th-century basilica &middot; Sea of Galilee, Israel</p>
-<img class="art-photo" data-place="tabgha-multiplication" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The altar and loaves-and-fishes mosaic in the Church of the Multiplication at Tabgha">
-
-<p class="music-story">Tabgha, from the Greek Heptapegon, &ldquo;seven springs,&rdquo; sits on the north-west shore of the Sea of Galilee, a few kilometres from Capernaum. Tradition sets the feeding of the five thousand here: five loaves and two fish, twelve baskets gathered up (Matthew 14:13&ndash;21; Mark 6:30&ndash;44; Luke 9:10&ndash;17; John 6:1&ndash;15) — the one miracle told in all four Gospels. A fourth-century church marked the spot in the pilgrim Egeria&rsquo;s day; a fifth-century basilica followed, and the present church, built in 1982 on the Byzantine plan, preserves its mosaic floor, including the famous basket of loaves between two fish before the altar. An honest note: the Gospels do not name Tabgha, and the feeding&rsquo;s exact shore is not proven — this is the traditional site, kept since at least the fourth century, not an excavated certainty. The visible church is modern; the mosaic is Byzantine.</p>
-<p class="music-credit">Photograph by Berthold Werner, released by the photographer into the public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_4.JPG">Wikimedia Commons</a> &middot; Public domain</p>
-</section>
-<section class="art-card" id="jericho-tell-es-sultan" data-lat="31.87111" data-lon="35.44389" data-map="Jericho, Palestine">
-<h3 class="music-title">Tell es-Sultan — Ancient Jericho</h3>
-<p class="art-date">Tell inhabited from c. 10,000 BCE &middot; Jericho, West Bank, Palestine</p>
-<p class="music-story">Tell es-Sultan, two kilometres north of modern Jericho beside the spring of Ein es-Sultan, is among the oldest continuously inhabited places on earth: a Neolithic settlement with a stone wall and a tower of about 8000 BCE, later a walled Bronze Age town, inscribed as a UNESCO World Heritage Site in 2023 as Ancient Jericho. Joshua 6 tells of Israel&rsquo;s conquest of Jericho, its walls falling after the priests&rsquo; trumpets; later Jericho stories include Elisha healing the spring (2 Kings 2:19&ndash;22) and Zacchaeus climbing the sycamore to see Jesus (Luke 19:1&ndash;10). An honest note, stated plainly: scholars debate whether a walled Late Bronze Age city stood on the tell at the time the Joshua story is usually dated, and Kathleen Kenyon&rsquo;s excavations found no such city — the tell&rsquo;s great age is certain, the Joshua connection is a matter of faith and ongoing argument, not of settled excavation. IMAGELESS in this haul: no image whose license version could be pinned to its source page was found in time; see REPORT.md for the held candidate.</p>
-</section>
-<h2>Wall Seven — Egypt and Sinai</h2>
-<p>Desert monasteries, a pilgrimage city, and the mines where the alphabet began.</p>
-<section class="art-card" id="st-anthonys-monastery" data-lat="28.9242" data-lon="32.3496" data-map="Saint Anthony's Monastery, Egypt">
-<h3 class="music-title">St. Anthony's Monastery — Eastern Desert</h3>
-<p class="art-date">Founded late 3rd–early 4th century, followers of St. Anthony · Eastern Desert, Red Sea Governorate, Egypt</p>
-<img class="art-photo" data-place="st-anthonys-monastery" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The courtyard of the Monastery of Saint Anthony, Eastern Desert, Egypt">
-
-<p class="music-story">The monastery of St. Anthony the Great stands in an oasis in the Eastern Desert, built by the followers of Anthony after his death over the ground where the hermit lived. Athanasius of Alexandria's Life of Antony presents Anthony as giving up his possessions after hearing the Gospel call to sell all and follow (Matthew 19:21), then withdrawing to the desert; from that solitary life grew communal monasticism, and this monastery — with its churches, mill, bakery, gardens and the cave above it — is the oldest continuously inhabited monastery community of that tradition. The visible buildings are later than Anthony himself: the monastery was plundered, restored in the 12th century, and extensively restored again in modern times, and its oldest wall paintings date to the 7th–8th centuries. It is included here not as the scene of a biblical event, but as the desert-monastic world that carried the Scriptures forward — the life Athanasius wrote down, still lived on the same ground.</p>
-<p class="music-credit">Photograph by Berthold Werner · <a href="https://commons.wikimedia.org/wiki/File:Antonius_Kloster_BW_7.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="st-pauls-monastery-anchorite" data-lat="28.846667" data-lon="32.551667" data-map="Saint Paul's Monastery, Egypt">
-<h3 class="music-title">Monastery of St. Paul the Anchorite — Eastern Desert</h3>
-<p class="art-date">4th century · Eastern Desert, Red Sea Governorate, Egypt</p>
-<p class="music-story">IMAGELESS — no licensed exterior photograph was verified for this card; see REPORT.md. The Monastery of St. Paul the Anchorite (Deir Anba Boula), also called the Monastery of the Tigers, stands in the Eastern Desert south of St. Anthony's. It dates to the 4th century and was founded over the cave where Paul of Thebes — the first hermit of the desert tradition — is said to have lived for more than eighty years. The first monks here were disciples of Anthony, after they learned Paul's story; the monastery was raided, deserted for 119 years, and repopulated and rebuilt under Pope John XVI in 1701. Its church of St. Paul is built underground, dug into the cave itself, beside churches of St. Mercurius and the Archangel Michael, within high 18th–19th-century walls. A second spring is called the Pool of Mary, from a tradition that Mary, sister of Moses, washed her feet there during the Exodus — tradition, not excavated fact. No biblical event is claimed for this ground; it is the hermit world of the desert fathers, the community that preserved and copied the books of the canon in the Egyptian desert.</p>
-</section>
-<section class="art-card" id="wadi-natrun-st-macarius" data-lat="30.29139" data-lon="30.47611" data-map="Wadi Natrun - Saint Macarius, Egypt">
-<h3 class="music-title">Monastery of St. Macarius the Great — Wadi Natrun</h3>
-<p class="art-date">Founded c. 360 · Wadi El Natrun, Beheira Governorate, Egypt</p>
-<img class="art-photo" data-place="wadi-natrun-st-macarius" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Monastery of Saint Macarius the Great at Wadi Natrun">
-
-<p class="music-story">Deir Anba Maqar, the Monastery of St. Macarius the Great, stands in Wadi El Natrun — ancient Scetis — about 92 km north-west of Cairo. Tradition dates its founding to c. 360, by Macarius of Egypt, a disciple of Anthony, who became spiritual father to thousands of monks of many nations; the monastery claims continuous habitation by monks from the 4th century to the present day. Among its monks were John the Dwarf, Arsenius, Poemen, Serapion and Moses the Black, names that run through the Sayings of the Desert Fathers. The visible monastery is a fortified complex of churches, cells and gardens, rebuilt and enlarged across the centuries, not a 4th-century building untouched; its churches hold wall paintings and relics of the early fathers. No biblical event happened on this ground. It stands here as Scetis itself — the desert school whose monks copied, prayed and preserved the Scriptures, the monastic stream through which the Ethiopian church's Ge'ez Bible and the wider canon survived.</p>
-<p class="music-credit">Photograph by Berthold Werner · <a href="https://commons.wikimedia.org/wiki/File:Macarius_Kloster_BW_8.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="abu-mena" data-lat="30.84105" data-lon="29.66349" data-map="Abu Mena, Egypt">
-<h3 class="music-title">Abu Mena — Pilgrimage City of St. Menas</h3>
-<p class="art-date">Late 4th century onwards · Near Alexandria, Egypt</p>
-<img class="art-photo" data-place="abu-mena" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Basilica of the Crypt at Abu Mena, holding the tomb where St. Menas was said to be buried">
-
-<p class="music-story">Abu Mena was a town, monastery complex and Christian pilgrimage centre in Late Antique Egypt, about 50 km south-west of Alexandria. It grew around the tomb of Menas of Alexandria, a martyr soldier of the late 3rd or early 4th century: tradition tells that the camel carrying his body stopped and refused to go further in the desert, and he was buried on that spot; a healing spring, a rediscovery by a shepherd, and then churches followed, until by the late 4th century Abu Mena was a major pilgrimage city, expanded under the emperor Arcadius, with a great basilica, a martyr church, a baptistery, baths, hostels and workshops, and the small terracotta Menas flasks pilgrims carried home across the Mediterranean. It was destroyed in the Muslim conquest of the mid-7th century. Honest scope note, in the site's own words: there are very few standing remains — the photograph shows the Basilica of the Crypt, and what survives is chiefly foundations, discernible in plan, not standing walls. Abu Mena was inscribed as a UNESCO World Heritage Site in 1979 for its importance to early Christianity. No book of the canon is set here; it is the pilgrimage church of the century after the canon's books were written, showing how the early church honoured its martyrs.</p>
-<p class="music-credit">Photograph by Iris Fernandez, Institute for the Study of the Ancient World · <a href="https://commons.wikimedia.org/wiki/File:Basilica_of_The_Crypt_at_Abu_Mena_(II).jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="serabit-el-khadim" data-lat="29.03667" data-lon="33.45917" data-map="Serabit el-Khadim, Sinai, Egypt">
-<h3 class="music-title">Serabit el-Khadim — Turquoise Mines and the First Alphabet</h3>
-<p class="art-date">Middle Kingdom temple, first built under Senusret I · South Sinai, Egypt</p>
-<p class="music-story">IMAGELESS — no licensed photograph was verified for this card; see REPORT.md. Serabit el-Khadim is a locality in south-west Sinai where turquoise (and copper) was mined extensively in antiquity, mainly by the ancient Egyptians. Excavation, first by Flinders Petrie in 1904–1905, revealed mining camps and a long-lived Temple of Hathor, "mistress of turquoise," first established in the Middle Kingdom under Senusret I (reigned 1971–1926 BC) and partly reconstructed in the New Kingdom, with chapels and commemorative stelae left by the mining expeditions along its paths. Its fame for this museum is the writing: about thirty inscriptions in Proto-Sinaitic script, found here from 1904, are among the earliest examples of alphabetic writing, likely influenced by Egyptian hieroglyphs and early Canaanite writing, and regarded by scholars as ancestral to the alphabetic tradition that would carry the Hebrew Bible and, through later scripts, the books of the canon. This card makes NO claim that Serabit is the Mount Sinai of Exodus — it is a mining and temple site in the same peninsula, honoured here for the alphabet, not for the Giving of the Law, which belongs to the St. Catherine's card already on the wall.</p>
-</section>
-<h2>Wall Eight — Greece and the Aegean</h2>
-<p>Paul's road through Greece — Corinth, Athens, Thessaloniki, Berea, and Samos.</p>
-<section class="art-card" id="acrocorinth-corinth" data-lat="37.88991" data-lon="22.86837" data-map="Corinth, Greece">
-<h3 class="music-title">Acrocorinth — Corinth</h3>
-<p class="art-date">Ancient acropolis, fortress layers to modern times &middot; Corinth, Greece</p>
-<img class="art-photo" data-place="acrocorinth-corinth" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The castle rock of Acrocorinth above Corinth">
-<p class="music-story">Acrocorinth was the acropolis of ancient Corinth, the fortified rock above the city on the Isthmus, used as a defensive position from antiquity to modern times. Below it lay the Roman city where Paul lived and worked for eighteen months (Acts 18:11), was brought before Gallio (Acts 18:12&ndash;17), and to whose church he wrote 1 and 2 Corinthians. Honest note: the castle walls in this photograph are the layered fortress of later centuries, not Paul&rsquo;s Corinth itself &mdash; the ancient city stands below the rock, and the rock is its citadel, not its church.</p>
-<p class="music-credit">Photograph by MM &middot; <a href="https://commons.wikimedia.org/wiki/File:Acrocorinto.jpg">Wikimedia Commons</a> &middot; Public domain</p>
-</section>
-<section class="art-card" id="areopagus-athens" data-lat="37.97222" data-lon="23.72361" data-map="Athens, Greece">
-<h3 class="music-title">The Areopagus — Athens</h3>
-<p class="art-date">Rock of the ancient council &middot; Athens, Greece</p>
-<img class="art-photo" data-place="areopagus-athens" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The bare rock of the Areopagus seen from the Acropolis, Athens">
-<p class="music-story">The Areopagus, or Mars&rsquo; Hill, is the bare rock spur west of the Acropolis where Athens&rsquo; ancient council sat in judgement. Paul, who had been reasoning daily in the marketplace (Acts 17:17), was brought here and stood &ldquo;in the midst of Mars&rsquo; hill&rdquo; (Acts 17:22), telling the Athenians of the altar he had found &ldquo;TO THE UNKNOWN GOD&rdquo; (Acts 17:23) and proclaiming the God who &ldquo;dwelleth not in temples made with hands&rdquo; (Acts 17:24). Among those who heard him was Dionysius the Areopagite (Acts 17:34). The rock itself, not a building, is the keeper here.</p>
-<p class="music-credit">Photograph by Jebulon &middot; <a href="https://commons.wikimedia.org/wiki/File:Areopagus_hill_Saint_Paul_from_Acropolis_Athens.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> — shared here under the same dedication.</p>
-</section>
-<section class="art-card" id="hagios-demetrios-thessaloniki" data-lat="40.63885" data-lon="22.94775" data-map="Thessaloniki, Greece">
-<h3 class="music-title">Hagios Demetrios — Thessaloniki</h3>
-<p class="art-date">Byzantine basilica, 7th-century foundation in its present form rebuilt after the 1917 fire &middot; Thessaloniki, Greece</p>
-<img class="art-photo" data-place="hagios-demetrios-thessaloniki" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Byzantine Church of Saint Demetrios, Thessaloniki">
-
-<p class="music-story">Thessaloniki is the city where Paul preached in the synagogue for three Sabbaths (Acts 17:1&ndash;3), where Jason sheltered him (Acts 17:5&ndash;9), and to whose church he wrote 1 and 2 Thessalonians. Its great church is Hagios Demetrios, dedicated to the city&rsquo;s patron saint, a Byzantine basilica counted among the Palaeochristian and Byzantine Monuments of Thessaloniki, inscribed by UNESCO in 1988. Honest note: this is not Paul&rsquo;s building &mdash; the church honours the later patron saint of the city Paul founded in the faith, and the present basilica was rebuilt after the fire of 1917 on the earlier church&rsquo;s form.</p>
-<p class="music-credit">Photograph by DMY, edited by MenkinAlRire &middot; <a href="https://commons.wikimedia.org/wiki/File:Hagios_Demetrios,_Thessaloniki_01-edit.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> — shared here under the same dedication.</p>
-</section>
-<section class="art-card" id="berea-veria" data-lat="40.52437" data-lon="22.20242" data-map="Veria, Greece">
-<h3 class="music-title">Berea — Veria</h3>
-<p class="art-date">Paul&rsquo;s second Macedonian stop &middot; Veria, Greece &mdash; pin is the town centre, approximate</p>
-<p class="music-story">After Thessaloniki, Paul and Silas came by night to Berea (Acts 17:10). Luke&rsquo;s verdict on its people is the one every reader of this canon is measured by: &ldquo;These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so&rdquo; (Acts 17:11). Sopater of Berea later travelled with Paul (Acts 20:4). The town is modern Veria in Central Macedonia, and a modern Bema monument in the town marks the tradition of Paul&rsquo;s preaching there &mdash; a memorial, not an excavated first-century platform, and no photograph is attached to this card (see REPORT.md).</p>
-<p class="music-credit">IMAGELESS &mdash; no photograph attached; see REPORT.md for the held image and the reason.</p>
-</section>
-<section class="art-card" id="pythagoreion-samos" data-lat="37.68763" data-lon="26.9426" data-map="Pythagoreion, Samos, Greece">
-<h3 class="music-title">Pythagoreion — Samos</h3>
-<p class="art-date">Ancient fortified port &middot; Pythagoreion, Samos, Greece</p>
-<img class="art-photo" data-place="pythagoreion-samos" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The statue of Pythagoras at the harbour of Pythagoreion, Samos">
-<p class="music-story">Pythagoreion is the ancient fortified port of Samos, with the sixth-century BC Tunnel of Eupalinos among its works; Pythagoreion and the Heraion of Samos were inscribed by UNESCO in 1992. On his final voyage toward Jerusalem, Paul&rsquo;s ship called at Samos (Acts 20:15), on the island-hopping route between Chios and Miletus. Honest note: the statue in this photograph is modern &mdash; Pythagoras, the island&rsquo;s famous son, in the harbour of the town renamed for him &mdash; not an ancient monument, and Paul&rsquo;s stop here was a ship&rsquo;s call, not a church-founding stay.</p>
-<p class="music-credit">Photograph by Petr Kraumann &middot; <a href="https://commons.wikimedia.org/wiki/File:Pythagoras%27_Statue,_Samos_-_panoramio.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> — shared here under the same license.</p>
-</section>
-<h2>Wall Nine — Asia Minor</h2>
-<p>Four of the seven churches of Revelation, and the theatres and agoras they stood in.</p>
-<section class="art-card" id="pergamum-acropolis-theatre" data-lat="39.1313" data-lon="27.1861" data-map="Pergamum, Turkey">
-<h3 class="music-title">The Theatre of Pergamum — Pergamum</h3>
-<p class="art-date">Hellenistic theatre, 3rd century BC · Acropolis, Bergama, Türkiye</p>
-<img class="art-photo" data-place="pergamum-acropolis-theatre" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The steep Hellenistic theatre of Pergamum on the Acropolis hillside">
-
-<p class="music-story">Pergamum was the Attalid capital of a Hellenistic kingdom and a centre of learning whose library rivalled Alexandria's; its theatre, cut into the steep west slope of the Acropolis, seated about 10,000 and is among the steepest ancient theatres known. Pergamum is one of the seven churches of Revelation: the letter in Revelation 2:12–17 commends believers who held fast "where Satan's throne is" and names Antipas, "my faithful witness," killed among them. An honest note: which Pergamene monument, if any, the phrase "Satan's throne" points to is a scholarly association, not a settled identification, and the theatre in this photograph is Hellenistic, not a first-century church building.</p>
-<p class="music-credit">Photograph by Bernard Gagnon · <a href="https://commons.wikimedia.org/w/index.php?curid=42275209">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="sardis-synagogue" data-lat="38.48833" data-lon="28.04028" data-map="Sardis, Turkey">
-<h3 class="music-title">The Synagogue at Sardis — Sardis</h3>
-<p class="art-date">Late 3rd century AD, in a Roman bath-gymnasium complex · Sart, near Salihli, Türkiye</p>
-<img class="art-photo" data-place="sardis-synagogue" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The monumental synagogue at Sardis, in the bath-gymnasium complex">
-
-<p class="music-story">Sardis was the capital of ancient Lydia, famed for the wealth of Croesus, and later a major Roman city. Its synagogue, converted from rooms of the city's great bath-gymnasium complex in the late 3rd century AD and remodelled in the 4th, is the largest ancient synagogue yet found, holding perhaps a thousand worshippers, its floors and inscriptions in Greek and Hebrew testifying to a prominent Jewish community. Sardis is one of the seven churches of Revelation: the letter in Revelation 3:1–6 warns a church with "a name that thou livest, and art dead" to wake up and strengthen what remains, promising the conqueror white garments and a name never blotted from the book of life. An honest note: the synagogue was destroyed in the Sassanian sack of 616 AD, centuries after the letter was written, and it is not a church building.</p>
-<p class="music-credit">Photograph by Carole Raddato · <a href="https://commons.wikimedia.org/w/index.php?curid=45906673">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="laodicea-on-the-lycus" data-lat="37.83531" data-lon="29.10969" data-map="Laodicea, Turkey">
-<h3 class="music-title">Laodicea on the Lycus — Laodicea</h3>
-<p class="art-date">Hellenistic and Roman city · Eskihisar, near Denizli, Türkiye</p>
-<img class="art-photo" data-place="laodicea-on-the-lycus" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ruins at Laodicea on the Lycus, near Denizli">
-
-<p class="music-story">Laodicea on the Lycus grew rich on banking, wool and trade at a road junction in the Lycus valley; after an earthquake in AD 60 it was rebuilt from its own resources, without imperial aid, according to Tacitus. It is one of the seven churches of Revelation, and the last addressed: the letter in Revelation 3:14–22 rebukes a church "neither cold nor hot" and calls it lukewarm, urging it to buy gold refined in fire, white garments, and eye salve, and promising that the conqueror will sit with Christ on his throne. Colossians also names Laodicea alongside Colossae and Hierapolis (Colossians 4:13, 15–16). An honest note: the standing ruins — temples, theatres, stadium, agora and a later church — are Roman and Byzantine, not the first-century congregation's own building.</p>
-<p class="music-credit">Photograph by Carole Raddato · <a href="https://commons.wikimedia.org/w/index.php?curid=45895605">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="hierapolis-theatre" data-lat="37.925" data-lon="29.12583" data-map="Hierapolis, Turkey">
-<h3 class="music-title">The Theatre at Hierapolis — Hierapolis</h3>
-<p class="art-date">Roman theatre, 2nd century AD, renovated under Septimius Severus · Pamukkale, Denizli, Türkiye</p>
-<img class="art-photo" data-place="hierapolis-theatre" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Roman theatre at Hierapolis">
-
-<p class="music-story">Hierapolis, the "Holy City" of Phrygia, grew around hot springs above the white travertine terraces of Pamukkale; its theatre, built in the 2nd century AD under Hadrian on an earlier theatre and renovated under Septimius Severus, is one of the best-preserved Roman theatres in Asia Minor, and the city with Pamukkale has been a UNESCO World Heritage Site since 1988. Colossians 4:13 names Hierapolis with Laodicea and Colossae as places for which Epaphras laboured, and tradition associates the city with the apostle Philip, whose martyrdom and burial here are claimed by early tradition. An honest note: the Philip association is tradition, and the theatre itself is a Roman civic building, not a church.</p>
-<p class="music-credit">Photograph by Carole Raddato · <a href="https://commons.wikimedia.org/wiki/File:The_Roman_theatre,_built_in_the_2nd_century_AD_under_Hadrian_on_the_ruins_of_an_earlier_theatre,_later_renovated_under_Septimius_Severus,_Hierapolis,_Turkey_-_17033895960.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="smyrna-agora" data-lat="38.41889" data-lon="27.13778" data-map="Smyrna, Turkey">
-<h3 class="music-title">The Agora of Smyrna — Smyrna</h3>
-<p class="art-date">Greek agora, 4th century BC, rebuilt after the AD 178 earthquake · İzmir, Türkiye</p>
-<img class="art-photo" data-place="smyrna-agora" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Columns and arches of the Agora of Smyrna in İzmir">
-
-<p class="music-story">Smyrna, on the Aegean coast of Ionia, was a great port city, fiercely loyal to Rome and a centre of emperor worship. Its agora was built by the Greeks in the 4th century BC and, ruined by an earthquake in AD 178, was rebuilt under the emperor Marcus Aurelius; its underground galleries and colonnades still stand in the heart of modern İzmir. Smyrna is one of the seven churches of Revelation: the letter in Revelation 2:8–11, from the one "which was dead, and is alive," knows the church's affliction and poverty — "but thou art rich" — warns of ten days of tribulation, and promises the crown of life to the one who is faithful unto death. An honest note: the agora is a Roman civic rebuilding, not a church, and the early Christian account that Polycarp, bishop of Smyrna, was martyred there about AD 155 is tradition from the early church's own martyrdom account, not an excavated fact.</p>
-<p class="music-credit">Photograph by Carole Raddato · <a href="https://commons.wikimedia.org/w/index.php?curid=45906874">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="myra-st-nicholas-fresco" data-lat="36.24429" data-lon="29.98539" data-map="Myra, Turkey">
-<h3 class="music-title">St. Nicholas Frescoes — Myra</h3>
-<p class="art-date">12th-century frescoes in the Church of St. Nicholas · Demre, Antalya, Türkiye</p>
-<img class="art-photo" data-place="myra-st-nicholas-fresco" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Frescoes of the life of St. Nicholas in the northeast aisle of his church at Myra">
-
-<p class="music-story">Myra was a leading city of Lycia, and its port is where Paul, on his voyage to Rome, changed ships: "we sailed over the sea of Cilicia and Pamphylia, and came to Myra, a city of Lycia," where the centurion found a ship of Alexandria sailing into Italy (Acts 27:5–6). The Church of St. Nicholas here — earliest church 6th century, present building mainly 8th century onward, with a monastery added in the 11th — honours Nicholas, bishop of Myra, whose relics were taken to Bari in 1087. The frescoes in this photograph, in the northeast aisle arcade, depict the life and legends of St. Nicholas and date from the 12th century; they are described as the only surviving St. Nicholas cycle in Turkey. An honest note: the frescoes are medieval, not from Nicholas's own lifetime, and the church is now a museum.</p>
-<p class="music-credit">Photograph by Dosseman · <a href="https://commons.wikimedia.org/wiki/File:St._Nicholas_Church,_Demre_5922.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
-</section>
-<h2>Wall Ten — Mesopotamia and Persia</h2>
-<p>Babylon, Ur, Nineveh, Nimrud, Susa, and Hamadan — the eastern world of the exile and of Esther.</p>
-<section class="art-card" id="babylon-southern-palace" data-lat="32.5425" data-lon="44.42111" data-map="Babylon, Iraq">
-<h3 class="music-title">The Southern Palace — Babylon</h3>
-<p class="art-date">6th century BC, reconstructed in part &middot; Babylon, near Hillah, Iraq</p>
-<img class="art-photo" data-place="babylon-southern-palace" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Panorama of the reconstructed Southern Palace of Nebuchadnezzar II at Babylon">
-
-<p class="music-story">Babylon, on the Euphrates south of Baghdad, is today a field of mounds and broken mud-brick: only a small part of the ancient city has ever been excavated, and much of what a visitor sees is reconstruction — including this Southern Palace of Nebuchadnezzar II (reigned 605–562 BC) and the replica Ishtar Gate nearby, both raised in the 1980s over the ancient plan. The original gate's glazed-brick animals now stand largely in Berlin. Babylon was inscribed as a UNESCO World Heritage Site in 2019. Its canon chapters are the Exile itself: Nebuchadnezzar's capture of Jerusalem and deportation of Judah (2 Kings 24–25; Daniel 1), the court tales of Daniel in Babylon (Daniel 2, 5), the exiles' lament "by the rivers of Babylon" (Psalm 137), and the return under Cyrus (Ezra 1). Nothing here is a standing ancient palace in the ordinary sense — it is a ruin field with reconstructed walls, honestly shown as such.</p>
-<p class="music-credit">Photograph by Osama Shukir Muhammed Amin &middot; <a href="https://commons.wikimedia.org/wiki/File:Panorama_view_of_the_reconstructed_Southern_Palace_of_Nebuchadnezzar_II,_6th_century_BC,_Babylon,_Iraq.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="ur-ziggurat" data-lat="30.96278" data-lon="46.10306" data-map="Ur, Iraq">
-<h3 class="music-title">The Ziggurat of Ur — Ur</h3>
-<p class="art-date">Built c. 2100 BC, restored in antiquity and again in the 1980s &middot; Tell el-Muqayyar, near Nasiriyah, Iraq</p>
-<img class="art-photo" data-place="ur-ziggurat" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The partially reconstructed facade and staircase of the Ziggurat of Ur">
-
-<p class="music-story">The Great Ziggurat of Ur, temple-tower of the moon god Nanna, was built by King Ur-Nammu of the Third Dynasty of Ur around 2100 BC, restored by the Neo-Babylonian king Nabonidus in the 6th century BC, excavated by Leonard Woolley in the 1920s–1930s, and partly re-faced with a new staircase in the 1980s — so the photograph shows ancient core under a modern skin, and the card says so. Ur is traditionally identified with "Ur of the Chaldees," the city Abram left with his father Terah (Genesis 11:28, 31; 12:1), though that identification is a scholarly identification, not a fact the stones themselves prove. The site, inscribed with the Ahwar of Southern Iraq as a UNESCO World Heritage Site in 2016, is a ruin field of mounds around the ziggurat, not a standing city, and visiting conditions in southern Iraq change — check current advice before any visit.</p>
-<p class="music-credit">Photograph by Tla2006, released by the photographer into the public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg">Wikimedia Commons</a> &middot; Public domain</p>
-</section>
-<section class="art-card" id="nineveh-mashki-gate" data-lat="36.35944" data-lon="43.15278" data-map="Nineveh, Iraq">
-<h3 class="music-title">The Mashki Gate — Nineveh</h3>
-<p class="art-date">Assyrian gate, reconstructed in the 1970s, photographed 2014, destroyed 2016 &middot; East bank of the Tigris, Mosul, Iraq</p>
-<img class="art-photo" data-place="nineveh-mashki-gate" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The reconstructed Mashki Gate of Nineveh before its destruction">
-
-<p class="music-story">Nineveh, capital of the Neo-Assyrian Empire at its height under Sennacherib (reigned 705–681 BC), sprawled behind a wall some 12 kilometres long with fifteen gates. The Mashki Gate — the "Gate of the Watering Places," opening toward the Tigris — was rebuilt in mud-brick over its stone footings in the 1970s as a symbol of Mosul's history, and this photograph shows that reconstruction, not an untouched Assyrian gate. In 2016 it was bulldozed by the Islamic State; since then Iraqi and American archaeologists restoring the gate have recovered buried 7th-century BC palace reliefs from its chambers. The site today is mounds, wall lines and a working excavation inside a recovering city, not a safely visitable monument in the ordinary sense. Its canon chapters are Jonah's mission to the "great city" (Jonah 1–4), Nahum's oracle against it (Nahum 1–3), and Sennacherib's siege of Jerusalem (2 Kings 18–19; Isaiah 36–37).</p>
-<p class="music-credit">Photograph by Mohamed albaroodi91 &middot; <a href="https://commons.wikimedia.org/wiki/File:Mashki_gate.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="nimrud-lamassu" data-lat="36.09806" data-lon="43.32889" data-map="Nimrud, Iraq">
-<h3 class="music-title">A Lamassu at the North-West Palace — Nimrud (Calah)</h3>
-<p class="art-date">9th century BC, photographed before destruction in 2015 &middot; Nimrud, south of Mosul, Iraq</p>
-<img class="art-photo" data-place="nimrud-lamassu" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="A lamassu, a human-headed winged bull, guarding a palace entrance at Nimrud">
-
-<p class="music-story">Nimrud is the ancient Assyrian city Kalhu, identified since the 19th century with the biblical Calah of Genesis 10:11–12 ("Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah"). Ashurnasirpal II (reigned 883–859 BC) made it his capital in 879 BC, building the North-West Palace whose doorways were guarded by colossal lamassu — human-headed winged bulls and lions, five-legged so they read correctly from front and side. The photograph shows one such guardian in place before 2015; in that year the Islamic State smashed the gate guardians and blew up the palace, and visitors later found around 90 percent of the excavated portion destroyed. What remains is a guarded ruin field under reconstruction, and this card is a record of what stood, not a photograph of what stands today. Genesis 10 and Micah 5:6 (the "land of Assyria" as "the land of Nimrod") are its canon ties.</p>
-<p class="music-credit">Photograph by M. Chohan &middot; <a href="https://commons.wikimedia.org/wiki/File:Iraq;_Nimrud_-_Assyria,_Lamassu's_Guarding_Palace_Entrance.jpg">Wikimedia Commons</a> &middot; Public domain</p>
-</section>
-<section class="art-card" id="susa-apadana-courtyard" data-lat="32.19056" data-lon="48.25778" data-map="Susa, Iran">
-<h3 class="music-title">The Apadana Courtyard — Susa (Shushan)</h3>
-<p class="art-date">Achaemenid palace, excavated &middot; Shush, Khuzestan Province, Iran</p>
-<img class="art-photo" data-place="susa-apadana-courtyard" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The excavated courtyard of the Apadana at Susa, with its mud pavement in the foreground">
-<p class="music-story">Susa — biblical Shushan — was capital of Elam and winter capital of the Achaemenid Persian kings, and today is three archaeological mounds under and beside the modern town of Shush, inscribed as a UNESCO World Heritage Site in 2015. The photograph shows the excavated courtyard of the Apadana, the great audience hall of Darius I's palace: mud pavement in the foreground, excavated court behind — foundations and column bases, not a standing hall. Its great glazed-brick panels and bull capitals now stand largely in the Louvre. The canon walks this court: Esther's story is set "in Shushan the palace" (Esther 1:2; the whole book), Nehemiah was cupbearer there (Nehemiah 1:1), and Daniel's vision came to him "in Shushan the palace" (Daniel 8:2).</p>
-<p class="music-credit">Photograph by Pentocelo, released by the photographer into the public domain &middot; <a href="https://commons.wikimedia.org/wiki/File:Ground_and_Courtyard_Apadana_Susa.jpg">Wikimedia Commons</a> &middot; Public domain</p>
-</section>
-<section class="art-card" id="hamadan-esther-mordechai-tomb" data-lat="34.798" data-lon="48.51282" data-map="Hamadan, Iran">
-<h3 class="music-title">The Tomb of Esther and Mordecai — Hamadan</h3>
-<p class="art-date">Mausoleum, present brick dome c. 1602 over older graves &middot; Hamadan, Iran</p>
-<img class="art-photo" data-place="hamadan-esther-mordechai-tomb" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The domed brick mausoleum of Esther and Mordecai at Hamadan">
-
-<p class="music-story">This card is labelled tradition, not fact, and the distinction matters. Hamadan is ancient Ecbatana — the Achmetha of Ezra 6:2, where the scroll of Cyrus's decree was found — and its domed brick mausoleum, the present dome dated to about 1602 over gravesites first attested by travellers in the 11th–12th centuries (Benjamin of Tudela visited in 1067), is venerated by Iranian Jews as the burial place of Esther and Mordecai of the Book of Esther, and kept as a pilgrimage site, above all at Purim. That identification is Judeo-Persian tradition: it appears in neither Talmud, a competing tradition places Esther's tomb in the Galilee, and the historian Ernst Herzfeld argued the present structure may belong instead to Shushan-Dukht, the Jewish queen of Yazdegerd I (reigned 399–420). What the photograph certainly shows is a living shrine — a domed mausoleum with two decorated wooden cenotaphs inside and a synagogue beside it — not an excavated biblical grave. The Book of Esther itself is the canon tie, read here as the story the shrine keeps, not as proof of the burial.</p>
-<p class="music-credit">Photograph by Philippe Chavin (Simorg) &middot; <a href="https://commons.wikimedia.org/wiki/File:Hamadan_-_Mausoleum_of_Esther_and_Mordechai.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
-</section>
-<h2>Wall Eleven — The West</h2>
-<p>Carthage and Hippo, Cyrene and Petra, Hegra and Compostela — the faith's western road.</p>
-<section class="art-card" id="carthage" data-lat="36.85212" data-lon="10.31368" data-map="Carthage, Tunisia">
-<h3 class="music-title">Carthage — Tunisia</h3>
-<p class="art-date">Phoenician foundation, Roman refoundation · Carthage, Tunisia</p>
-<!-- IMAGELESS: no licensed image verified — see REPORT.md -->
-<p class="music-story">Carthage was a Phoenician city on the coast of modern Tunisia, destroyed by Rome in 146 BC and refounded as a great Roman city. In the early church it was the leading see of Roman Africa: Perpetua and Felicity were martyred there about 203, Tertullian (c. 155–240) wrote the first extensive Latin theology there, and Cyprian (c. 200–258) was its bishop until his martyrdom in 258. Carthage hosted several councils of the early African church. No scene of Scripture is set at Carthage; it stands here as the city of the Latin fathers who shaped how the West read the canon.</p>
-</section>
-<section class="art-card" id="hippo-regius" data-lat="36.8858" data-lon="7.75101" data-map="Hippo Regius, Algeria">
-<h3 class="music-title">Hippo Regius — Annaba, Algeria</h3>
-<p class="art-date">Augustine's see, 396–430 · Annaba, Algeria</p>
-<!-- IMAGELESS: no licensed image verified — see REPORT.md -->
-<p class="music-story">Hippo Regius, now Annaba in Algeria, was a Phoenician settlement that became a prosperous Roman colonia and the see of Augustine of Hippo, bishop here from 396 until his death in 430 during the Vandal siege of the city. Its Christian quarter holds a 42-metre basilica, still floored with mosaics, which may have been the basilica where Augustine preached — that identification is uncertain and is stated here as a possibility, not a fact. Hippo also hosted several early Christian councils. Augustine's Confessions and City of God, written from this see, shaped how the Latin West read the Psalms, the Gospels, and Paul.</p>
-</section>
-<section class="art-card" id="cyrene" data-lat="32.825" data-lon="21.85806" data-map="Cyrene, Libya">
-<h3 class="music-title">Cyrene — Shahhat, Libya</h3>
-<p class="art-date">Founded 631 BC · Shahhat, Libya</p>
-<img class="art-photo" data-place="cyrene" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ruins of Cyrene in Libya">
-<p class="music-story">Cyrene, near modern Shahhat in Libya, was founded by colonists from Thera in 631 BC, became a great Greek and then Roman city of Cyrenaica, and has been a UNESCO World Heritage Site since 1982. The Gospels name it in the Passion itself: Simon of Cyrene was compelled to carry Jesus' cross (Mark 15:21). Cyrene appears again in the early church: Lucius of Cyrene is named among the prophets and teachers of the church at Antioch (Acts 13:1). The photograph shows the ruins of the city, not any one building tied to Simon.</p>
-<p class="music-credit">Photograph by User:Man &middot; <a href="https://commons.wikimedia.org/wiki/File:Cyrene5.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="petra-al-khazneh" data-lat="30.32226" data-lon="35.45143" data-map="Petra, Jordan">
-<h3 class="music-title">The Treasury (Al-Khazneh) — Petra, Arabia Petraea</h3>
-<p class="art-date">Nabataean capital, annexed by Rome AD 106 · Petra, Jordan</p>
-<img class="art-photo" data-place="petra-al-khazneh" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Treasury facade at Petra, carved into the rose-red cliff">
-
-<p class="music-story">Petra was the capital of the Nabataean kingdom, an Arab caravan state grown rich on the incense trade between southern Arabia and the Mediterranean. In AD 106 the emperor Trajan annexed the kingdom into the Roman province of Arabia Petraea; the provincial capital moved to Bosra, while Petra kept the rank of metropolis. This is not presented as a Holy Land site: no scene of Scripture is set at Petra. Its canon tie is the world around the text — Aretas IV, the Nabataean king whose capital this was, is the Aretas whose governor guarded Damascus when Paul escaped over its wall (2 Corinthians 11:32). The Treasury itself is a tomb facade, carved into the cliff, not a temple.</p>
-<p class="music-credit">Photograph by Graham Racher &middot; <a href="https://commons.wikimedia.org/wiki/File:Al_Khazneh_Petra_edit_2.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> — shared here under the same license.</p>
-</section>
-<section class="art-card" id="hegra-qasr-al-farid" data-lat="26.77792" data-lon="37.95766" data-map="Hegra, Saudi Arabia">
-<h3 class="music-title">Qasr al-Farid — Hegra (Madain Saleh), Saudi Arabia</h3>
-<p class="art-date">1st century CE Nabataean tomb · AlUla region, Saudi Arabia</p>
-<!-- IMAGELESS: no licensed image verified — see REPORT.md -->
-<p class="music-story">Hegra, known today as Madain Saleh or Al-Hijr, was the second city of the Nabataean kingdom after Petra, a caravan crossroads on the incense route, and was inscribed as a UNESCO World Heritage Site in 2008, the first in Saudi Arabia. Its most famous tomb, Qasr al-Farid — the Lonely Castle — stands alone on its own rock, unfinished, its lower third still rough with chisel marks; its undated inscription is read as naming Hayyan son of Kuzza and his descendants, though the reading of one letter is disputed. Under Trajan, Roman legions occupied the site as the province of Arabia Petraea reached south. No scene of Scripture is set here; Hegra stands as the southern city of the same Nabataean world as Petra.</p>
-</section>
-<section class="art-card" id="santiago-de-compostela-cathedral" data-lat="42.88014" data-lon="-8.54398" data-map="Santiago de Compostela, Spain">
-<h3 class="music-title">The Cathedral — Santiago de Compostela, Spain</h3>
-<p class="art-date">Pilgrimage church · Santiago de Compostela, Spain</p>
-<img class="art-photo" data-place="santiago-de-compostela-cathedral" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The Cathedral of Santiago de Compostela in Spain">
-
-<p class="music-story">Santiago de Compostela has been one of the world's great pilgrimage destinations since pilgrims first arrived in the 9th century, and its cathedral stands on a burial site attributed to the Apostle James, at the end of the Camino de Santiago. That attribution is by tradition, and is stated here as tradition, not as excavated fact: the Gospels name James son of Zebedee among the Twelve (Matthew 4:21), and Acts records his martyrdom in Jerusalem (Acts 12:2) — nothing in Scripture places his burial in Galicia. The visible cathedral is a later building over the shrine, not an apostolic one.</p>
-<p class="music-credit">Photograph by Fernando &middot; <a href="https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
 </section>
 <p>Every photograph in this hall is public domain or freely licensed,
 fetched from its own Wikimedia Commons file page, where its license
@@ -618,50 +352,5 @@ stands. What could not be verified as freely given was not hung.</p>
 <p>© Cory Brent</p>
 <p class="translator-line">We did our best with every word.</p>
 </footer>
-
-<!-- MAP SCRIPT: reads every section.art-card's data-lat / data-lon / data-map
-     and draws one pin per distinct site. No separate data file to keep in step:
-     add a card with its three attributes and the pin appears on its own. -->
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script>
-(function () {
-  var box = document.getElementById('places-map');
-  if (!box || typeof L === 'undefined') return;
-  var cards = document.querySelectorAll('section.art-card[data-lat][data-lon]');
-  var groups = {};
-  var order = [];
-  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  for (var i = 0; i < cards.length; i++) {
-    var c = cards[i];
-    var lat = parseFloat(c.getAttribute('data-lat'));
-    var lon = parseFloat(c.getAttribute('data-lon'));
-    if (isNaN(lat) || isNaN(lon)) continue;
-    var key = lat.toFixed(4) + ',' + lon.toFixed(4);
-    if (!groups[key]) { groups[key] = { lat: lat, lon: lon, label: c.getAttribute('data-map') || '', links: [] }; order.push(key); }
-    var h = c.querySelector('h3');
-    groups[key].links.push({ id: c.id, title: h ? h.textContent : c.id });
-  }
-  if (!order.length) return;
-  box.innerHTML = '';
-  var map = L.map(box, { scrollWheelZoom: false });
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
-  var bounds = [];
-  for (var j = 0; j < order.length; j++) {
-    var g = groups[order[j]];
-    var html = '<strong>' + esc(g.label) + '</strong>';
-    for (var k = 0; k < g.links.length; k++) {
-      html += '<br><a href="#' + esc(g.links[k].id) + '">' + esc(g.links[k].title) + '</a>';
-    }
-    L.marker([g.lat, g.lon]).addTo(map).bindPopup(html);
-    bounds.push([g.lat, g.lon]);
-  }
-  map.on('popupopen', function (e) {
-    var links = e.popup.getElement().querySelectorAll('a');
-    for (var m = 0; m < links.length; m++) { links[m].addEventListener('click', function () { map.closePopup(); }); }
-  });
-  map.fitBounds(bounds, { padding: [30, 30] });
-})();
-</script>
-<script data-goatcounter="https://murkafool.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
