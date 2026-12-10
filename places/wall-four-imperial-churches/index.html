@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wall Four — The Imperial Churches — Places of the Book — Aingel Chronicles: The Complete 81-Book Ethiopian Canon in English</title>
+<meta name="description" content="Aingel Chronicles: The Complete 81-Book Ethiopian Canon in English — free to read and download. By Cory Brent.">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="paper">
+<nav class="crumbs"><a href="../../">Home</a> / <a href="../">Places of the Book</a> / Wall Four — The Imperial Churches</nav>
+<header class="chap-head"><h1>Wall Four — The Imperial Churches</h1></header>
+<main class="reading">
+<p>The great churches of the Christian empire: Justinian&rsquo;s Holy Wisdom, Ravenna&rsquo;s sanctuary of gold — and Rome&rsquo;s layered basilica, where the Cross grows as a tree.</p>
+<section class="art-card" id="hagia-sophia-istanbul">
+<h3 class="music-title">Hagia Sophia — Istanbul</h3>
+<p class="art-date">Built 532–537 &middot; Istanbul, Türkiye</p>
+<img class="art-photo" data-place="hagia-sophia-istanbul" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Hagia Sophia — dome, half-domes and minarets — seen from Sultanahmet Square">
+<p class="music-story">The present Hagia Sophia was built 532–537 on the orders of the Emperor Justinian I, designed by the Greek scientists Isidore of Miletus and Anthemius of Tralles — the third Church of the Holy Wisdom on the site. It was dedicated to the Logos, the Holy Wisdom of God, and its massive dome made it the world&rsquo;s largest cathedral for nearly a thousand years; it is considered the epitome of Byzantine architecture. It is named for <em>Sophia</em> — Holy Wisdom, the Wisdom of Proverbs 8 and of the Wisdom of Solomon, a book the Ethiopian canon keeps — and for a thousand years it was the great church of the Greek-reading Bible world.</p>
+<p class="music-credit">Photograph by Rraj89 &middot; <a href="https://commons.wikimedia.org/wiki/File:Hagia_Sofya,_Istanbul.jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
+</section>
+<section class="art-card" id="ravenna-san-vitale-apse-mosaic">
+<h3 class="music-title">The Apse Mosaic — San Vitale, Ravenna</h3>
+<p class="art-date">Consecrated 547 &middot; Ravenna, Italy</p>
+<img class="art-photo" data-place="ravenna-san-vitale-apse-mosaic" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="The apse mosaic of San Vitale: Christ enthroned between archangels, with St. Vitalis and Bishop Ecclesius">
+<p class="music-story">San Vitale was consecrated in 547 AD, and its sanctuary mosaics are among the supreme survivals of Byzantine art. In the apse, Christ sits enthroned between two archangels, with St. Vitalis and Bishop Ecclesius, who offers a model of the church; around the sanctuary stand the offering scenes of Abraham entertaining the angels and the Sacrifice of Isaac, the sacrifices of Abel and Melchizedek, and the famous court panels of the Emperor Justinian and the Empress Theodora. The walls read Genesis in gold: Abraham and Isaac (Genesis 18 and 22), Abel and Melchizedek (Genesis 4 and 14), framing the altar — the old sacrifices gathered around the Lamb.</p>
+<p class="music-credit">Photograph by Petar Milo&scaron;evi&cacute; &middot; <a href="https://commons.wikimedia.org/wiki/File:Apse_mosaic_-_Basilica_of_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> — shared here under the same license.</p>
+</section>
+<section class="art-card" id="rome-san-clemente-apse">
+<h3 class="music-title">The Apse Mosaic — San Clemente, Rome</h3>
+<p class="art-date">12th-century mosaic &middot; Rome</p>
+<img class="art-photo" data-place="rome-san-clemente-apse" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Apse mosaic of San Clemente, Rome: the Cross as the Tree of Life">
+<p class="music-story">Three tiers: the present basilica (just before 1100) over a fourth-century basilica converted from a Roman nobleman&rsquo;s house, part of which served as a house church in the first century; below that a second-century mithraeum. The twelfth-century apse mosaic shows the Cross as the Tree of Life. Dedicated to Pope Clement I, third successor of Peter — the &ldquo;fellowlabourer&rdquo; of Philippians 4:3 by early tradition — in the city where, by tradition, Peter and Paul were martyred, the city of Romans itself. An honest note: the mosaic is twelfth-century, not the first-century house-church layer, and the photo shows the upper church, not the dig below.</p>
+<p class="music-credit">Photograph by Sailko &middot; <a href="https://commons.wikimedia.org/wiki/File:San_Clemente,_mosaici_abside.JPG">Wikimedia Commons</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> — shared here under the same license.</p>
+</section>
+<p>Every photograph in this hall is public domain or freely licensed,
+fetched from its own Wikimedia Commons file page, where its license
+stands. What could not be verified as freely given was not hung.</p>
+</main>
+<script>
+// Places of the Book: the photographs travel as base64 text chunks
+// (the downloads pattern) and are assembled in the browser as each
+// one nears the viewport; the assembled bytes are checked against
+// each manifest's stated size before they hang.
+(function () {
+  var ROOT = '../../assets/places/';
+  function assemble(img) {
+    var slug = img.getAttribute('data-place');
+    fetch(ROOT + slug + '/manifest.json').then(function (r) {
+      return r.json();
+    }).then(function (m) {
+      var parts = new Array(m.chunks), idx = 0;
+      function worker() {
+        if (idx >= m.chunks) return Promise.resolve();
+        var i = idx++;
+        var name = 'c' + ('0000' + i).slice(-4) + '.txt';
+        return fetch(ROOT + slug + '/' + name).then(function (r) {
+          return r.text();
+        }).then(function (t) {
+          var bin = atob(t), arr = new Uint8Array(bin.length);
+          for (var j = 0; j < bin.length; j++) arr[j] = bin.charCodeAt(j);
+          parts[i] = arr;
+          return worker();
+        });
+      }
+      var pool = [];
+      for (var k = 0; k < 4; k++) pool.push(worker());
+      return Promise.all(pool).then(function () {
+        var blob = new Blob(parts, { type: 'image/jpeg' });
+        if (blob.size !== m.size) throw new Error('incomplete');
+        img.src = URL.createObjectURL(blob);
+      });
+    }).catch(function () { /* the frame stays quiet */ });
+  }
+  var imgs = document.querySelectorAll('img[data-place]');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { io.unobserve(e.target); assemble(e.target); }
+      });
+    }, { rootMargin: '600px' });
+    imgs.forEach(function (img) { io.observe(img); });
+  } else {
+    imgs.forEach(assemble);
+  }
+})();
+</script>
+<footer class="site-footer">
+<p>© Cory Brent</p>
+<p class="translator-line">We did our best with every word.</p>
+</footer>
+</body>
+</html>
