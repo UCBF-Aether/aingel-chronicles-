@@ -74,6 +74,11 @@ body.paper .eyebrow{color:var(--bronze)}
 .from-line{font-style:italic;color:var(--bronze);text-align:center;font-size:1.1rem;margin:.2rem 0}
 .section-link{text-align:center;margin:.3rem 0 .8rem}
 .story-art{width:100%;height:auto;border-radius:.4rem;display:block;margin-bottom:1rem}
+.kids-listen{text-align:center;background:#241a0c;border:1px solid #4a3512;border-radius:.6rem;padding:1rem 1rem .8rem;margin-bottom:1.4rem}
+.kids-listen audio{width:100%;max-width:28rem}
+.listen-label{text-transform:uppercase;letter-spacing:.25em;font-size:.8rem;color:#b99a55;margin:0 0 .6rem}
+.listen-dl{margin:.5rem 0 0;font-size:.95rem}
+.listen-dl a{color:#b99a55}
 .closing-line{text-align:center;font-style:italic;color:var(--bronze);font-size:1.08rem;margin:1.6rem 0 .4rem}
 .story-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:.9rem;max-width:56rem;margin:1rem auto}
 .story-list a{display:block;text-decoration:none}
