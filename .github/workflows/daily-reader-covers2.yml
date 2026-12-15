@@ -1,0 +1,23 @@
+name: Daily Reader sharp covers
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace covers
+        run: |
+          curl -sL "$(head -1 daily-reader-covers2.txt)" -o covers2.tar
+          echo "3a2f377b257eb6356aa1ec23a5affdd2fe0e3bedc59e8ac8711685404fb084e0  covers2.tar" | sha256sum -c -
+          tar -xf covers2.tar -C assets/daily-covers
+          ls assets/daily-covers | wc -l
+      - name: Commit covers
+        run: |
+          git config user.name "UCBF-Aether"
+          git config user.email "corybrent.cb@gmail.com"
+          git add assets/daily-covers
+          git commit -m "Sharper Daily Reader booklet covers"
+          git push
