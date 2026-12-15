@@ -1,0 +1,24 @@
+name: Daily Reader nav buttons
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add Home and Back buttons
+        run: |
+          NAV='<p class="card-btns" style="text-align:center;padding-top:1rem"><a class="btn" href="../../">Home</a> <a class="btn btn-alt" href="../">Back to all booklets</a></p>'
+          for f in daily-reader/day*/index.html; do
+            grep -q 'Back to all booklets' "$f" || sed -i "s|<body class=\"dark\">|<body class=\"dark\">\n$NAV|" "$f"
+          done
+          grep -l 'Back to all booklets' daily-reader/day*/index.html | wc -l
+      - name: Commit nav
+        run: |
+          git config user.name "UCBF-Aether"
+          git config user.email "corybrent.cb@gmail.com"
+          git add daily-reader
+          git commit -m "Home and Back buttons on Daily Reader pages"
+          git push
