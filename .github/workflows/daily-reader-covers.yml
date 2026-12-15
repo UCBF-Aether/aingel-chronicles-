@@ -1,0 +1,24 @@
+name: Daily Reader covers
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify covers
+        run: |
+          curl -sL "https://muse.ai/files/823287394200818/1495406925901113/4r871bxj8hrvyvnf3y5xku3z/covers.tar" -o covers.tar
+          echo "7aab9b5c6193595477a0c3ed22de8f06437e38684bb3cc3f35e8e1d4d2f3c9ed  covers.tar" | sha256sum -c -
+          mkdir -p assets/daily-covers
+          tar -xf covers.tar -C assets/daily-covers
+          ls assets/daily-covers | wc -l
+      - name: Commit covers
+        run: |
+          git config user.name "UCBF-Aether"
+          git config user.email "corybrent.cb@gmail.com"
+          git add assets/daily-covers
+          git commit -m "Add 365 Daily Reader cover thumbnails"
+          git push
