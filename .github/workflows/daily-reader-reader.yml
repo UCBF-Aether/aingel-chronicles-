@@ -1,0 +1,33 @@
+name: Daily Reader reader pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download chunks
+        run: |
+          i=0
+          while read -r url || [ -n "$url" ]; do
+            printf -v n "%02d" $i
+            curl -sL "$url" -o "chunk-$n"
+            i=$((i+1))
+          done < daily-reader-reader-chunks.txt
+          ls chunk-* | wc -l
+      - name: Reassemble and verify
+        run: |
+          cat chunk-* > reader.tar
+          echo "464bfecb93efc6c031bb63c3dc610f71101015d716099ddc05d732c5d0b4b3ed  reader.tar" | sha256sum -c -
+          mkdir -p daily-reader
+          tar -xf reader.tar -C daily-reader
+          ls daily-reader | wc -l
+      - name: Commit reader pages
+        run: |
+          git config user.name "UCBF-Aether"
+          git config user.email "corybrent.cb@gmail.com"
+          git add daily-reader
+          git commit -m "Add 365 Daily Reader on-site reader pages"
+          git push
