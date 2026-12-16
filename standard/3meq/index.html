@@ -15,10 +15,8 @@
 <h1>3 Meqabyan</h1>
 
 </header>
-<aside class="correction-note" role="note" style="margin:1rem auto;max-width:44rem;padding:1rem 1.25rem;border:2px solid #b8860b;background:#fff8e1;color:#1a1a1a;border-radius:8px;line-height:1.55;text-align:left"><p style="margin:0"><strong>Restored &mdash; 15 December 2026:</strong> This is now the genuine 3 Meqabyan &mdash; 10 chapters, 209 verses, translated fresh from the Ge&rsquo;ez text digitized by Beta ma&#7779;&#257;&#7717;&#601;ft (LIT5839ThirdEthioMaccabees, EOTC printed Bible), CC BY-SA 4.0. It replaces the 21-chapter alternate rendering of 2 Meqabyan that stood here under this title in error. We are sorry for that error. &mdash; Cory Brent. See <a href="../../honest/">The Honest Page</a>.</p></aside>
-
 <main>
-<section class="book-intro"><p>The Third Book of Meqabyan is a sermon, not a history of wars: Sebelyanos, who would not bow to Adam, tells how he leads Adam's children astray, and the prophet answers him — Adam's fall, repentance, the honest life, death, and the resurrection and judgment to come. We did our best with every word.</p><p>Source: the Ge'ez text of the Third Book of Meqabyan as digitized by Beta maṣāḥǝft (Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg) from the EOTC printed Bible (LIT5839ThirdEthioMaccabees), licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0, <a href="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</a>). Changes made: translated fresh into English for the Aingel Chronicles; verse divisions follow the Ge'ez source. This translation is shared under the same licence, CC BY-SA 4.0.</p></section>
+<section class="book-intro"><p>The Third Book of Meqabyan is a sermon, not a history of wars: Sebelyanos, who would not bow to Adam, tells how he leads Adam's children astray, and the prophet answers him — Adam's fall, repentance, the honest life, death, and the resurrection and judgment to come. We did our best with every word.</p></section>
 <p class="track-book-count" data-book="3meq" data-total="10">0 of 10 chapters read</p>
 <ol class="chap-list">
 <li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="1"><span>Chapter 1</span></label><a class="chap-go" href="1.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="2"><span>Chapter 2</span></label><a class="chap-go" href="2.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="3"><span>Chapter 3</span></label><a class="chap-go" href="3.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="4"><span>Chapter 4</span></label><a class="chap-go" href="4.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="5"><span>Chapter 5</span></label><a class="chap-go" href="5.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="6"><span>Chapter 6</span></label><a class="chap-go" href="6.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="7"><span>Chapter 7</span></label><a class="chap-go" href="7.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="8"><span>Chapter 8</span></label><a class="chap-go" href="8.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="9"><span>Chapter 9</span></label><a class="chap-go" href="9.html">Read</a></li><li><label class="chap-check"><input type="checkbox" class="track-ch" data-book="3meq" data-ch="10"><span>Chapter 10</span></label><a class="chap-go" href="10.html">Read</a></li>
@@ -28,7 +26,7 @@
 <script>
 
 var READ_KEY = 'aingel-read-v1';
-var TRACKER_TOTAL = 2071;
+var TRACKER_TOTAL = 2082;
 function readState() {
   try {
     var raw = localStorage.getItem(READ_KEY);
@@ -74,7 +72,7 @@ function syncBookUI(slug) {
   var pctTxt = (pct % 1 === 0) ? String(Math.round(pct)) : pct.toFixed(1);
   var sums = document.querySelectorAll('.track-summary');
   for (var s2 = 0; s2 < sums.length; s2++) {
-    sums[s2].textContent = 'Your reading: ' + total + ' of 2,071 chapters \u00b7 ' + pctTxt + '%';
+    sums[s2].textContent = 'Your reading: ' + total + ' of 2,082 chapters \u00b7 ' + pctTxt + '%';
   }
 }
 function refreshTracker() {
