@@ -102,7 +102,7 @@
 <script>
 
 var READ_KEY = 'aingel-read-v1';
-var TRACKER_TOTAL = 2042;
+var TRACKER_TOTAL = 2080;
 function readState() {
   try {
     var raw = localStorage.getItem(READ_KEY);
@@ -148,7 +148,7 @@ function syncBookUI(slug) {
   var pctTxt = (pct % 1 === 0) ? String(Math.round(pct)) : pct.toFixed(1);
   var sums = document.querySelectorAll('.track-summary');
   for (var s2 = 0; s2 < sums.length; s2++) {
-    sums[s2].textContent = 'Your reading: ' + total + ' of 2,042 chapters \u00b7 ' + pctTxt + '%';
+    sums[s2].textContent = 'Your reading: ' + total + ' of 2,080 chapters \u00b7 ' + pctTxt + '%';
   }
 }
 function refreshTracker() {
