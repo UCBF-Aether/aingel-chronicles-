@@ -138,9 +138,10 @@ jobs:
           ZWFkZXIgYXNzZXRzL2RhaWx5LWNvdmVycyB3aGF0cy1uZXcvaW5kZXguaHRtbCBob25lc3QvaW5kZXguaHRtbApnaXQgcm0gLXEg
           LS1jYWNoZWQgLmdpdGh1Yi93b3JrZmxvd3MvZmluaXNoMjMtZGFpbHktcmVhZGVyLnltbCAyPi9kZXYvbnVsbCB8fCB0cnVlCnJt
           IC1mIC5naXRodWIvd29ya2Zsb3dzL2ZpbmlzaDIzLWRhaWx5LXJlYWRlci55bWwKZ2l0IGFkZCAtQSAuZ2l0aHViL3dvcmtmbG93
-          cy9maW5pc2gyMy1kYWlseS1yZWFkZXIueW1sCmdpdCBzdGF0dXMgLS1wb3JjZWxhaW4gfCBoZWFkIC0yMCB8fCB0cnVlCmdpdCBj
-          b21taXQgLW0gIkZpbmlzaDIzIERhaWx5IFJlYWRlciAzNCByZWJ1aWx0IGRheXMgc3dhcHBlZCBpbiAoU2lub2RvcyAzOC00OSwg
-          Sm9zaXBwb24gNjAtNjUsIHRhaWwgcmUtY3V0KTsgd29yZGluZyBmaW5hbCIKZ2l0IHB1c2ggb3JpZ2luIEhFQUQ6bWFpbgo=
+          cy9maW5pc2gyMy1kYWlseS1yZWFkZXIueW1sIDI+L2Rldi9udWxsIHx8IHRydWUKZ2l0IHN0YXR1cyAtLXBvcmNlbGFpbiB8IGhl
+          YWQgLTIwIHx8IHRydWUKZ2l0IGNvbW1pdCAtbSAiRmluaXNoMjMgRGFpbHkgUmVhZGVyIDM0IHJlYnVpbHQgZGF5cyBzd2FwcGVk
+          IGluIChTaW5vZG9zIDM4LTQ5LCBKb3NpcHBvbiA2MC02NSwgdGFpbCByZS1jdXQpOyB3b3JkaW5nIGZpbmFsIgpnaXQgcHVzaCBv
+          cmlnaW4gSEVBRDptYWluCg==
           EOF
           base64 -d run.sh.b64 > run.sh
           bash run.sh
